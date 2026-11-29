@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:47:42.174065+00:00",
+  "updated_at": "2026-11-29T15:06:57.238459+00:00",
   "items": [
     {
       "id": "feed-10b69b7ed4",
@@ -15,6 +15,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblZTM00wSDI1V281Z2tDOHA2OGxuaC1OX254WjZ5WU00RDVnalRpa0VUd1ZtNWxvdEQyeldWV1JQYVRENlVGeF9PaWZWNWwwVHVIU19VXzRfYXNrdjBjRkFDeWF6d0dOZHlScHNyT2dlY2QxV2ZFVWhPa3BRSnljQ1RnMXJYV1NpcElNektwLTZTTmQzQXVUNXNXclR0ZmctbWJOYlljd3FLSHRR?oc=5"
     },
     {
+      "id": "feed-dde68d13fb",
+      "manual": false,
+      "date": "2026-11-18T08:00:00+00:00",
+      "date_label": "18 novembre 2026",
+      "tag": "media",
+      "title": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
+      "title_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
+      "body": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina &nbsp;&nbsp; CIDRAP",
+      "body_en": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina &nbsp;&nbsp; CIDRAP",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUC12X1hQMnNsV1hGY0l2TW9tQ2JlWnNIZFVVaFVNR3RDeHFVRWFjMEdmclAyb2VOaW5KQWYzS3NTNjBVWVVMQmEzT2NJSDdONEJVQ3FZYlMySDRoeGFEMk1rX3U0bVRlaGFSbUFVTGZxZVlTcDVOTGhIc3Eyd2FhUDFGemo5cUE3WXYzVTI1TzdUT2tCRWdtcWdrcWxqNDA3eDBNNlFfajM2cDNuTXFpWFRGMXN3ZjVjSm84NHg5MA?oc=5"
+    },
+    {
       "id": "feed-16b9113af6",
       "manual": false,
       "date": "2026-11-13T08:00:00+00:00",
@@ -26,6 +39,19 @@
       "body_en": "Hantavirus sur le navire M/V Hondius: la transmission interhumaine confirmée &nbsp;&nbsp; HUG - Hôpitaux universitaires de Genève",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcS1CNGxXU1MyRnVsYzNRa3R5SkJaMGo0cFRYSF9yZ2xMVTZ2eDVvVGFJTHZPa2VvWE1CbG5jcDZtenpZNDVvbHhKUW9OUVVwRGp3SlF5Z3V2N2VwR2JOZ1NRZm9Vc0JRckdzZ25qNW1WZEVGRUwweWZiMkR4Z0pqWGhBbjlsOWx6Szc5cDRKWF9OSmUxSHhJaXQyMG1VTE5oZV9ROV9Yam1lWXlDYjFtb2Zn?oc=5"
+    },
+    {
+      "id": "feed-a7e563cfc4",
+      "manual": false,
+      "date": "2026-11-13T08:00:00+00:00",
+      "date_label": "13 novembre 2026",
+      "tag": "media",
+      "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+      "title_en": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+      "body": "Human-to-human hantavirus spread confirmed on cruise ship &nbsp;&nbsp; Medical Xpress",
+      "body_en": "Human-to-human hantavirus spread confirmed on cruise ship &nbsp;&nbsp; Medical Xpress",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5"
     },
     {
       "id": "feed-9db71ba541",
@@ -54,17 +80,30 @@
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5"
     },
     {
-      "id": "feed-1305e8698b",
+      "id": "feed-ba448907e2",
       "manual": false,
       "date": "2026-11-12T08:00:00+00:00",
       "date_label": "12 novembre 2026",
       "tag": "media",
-      "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak - Science | AAAS",
-      "title_en": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak - Science | AAAS",
-      "body": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak &nbsp;&nbsp; Science | AAAS",
-      "body_en": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak &nbsp;&nbsp; Science | AAAS",
+      "title": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
+      "title_en": "Andes hantavirus outbreak examined by scientists through its genome - Le Monde.fr",
+      "body": "Andes hantavirus outbreak examined by scientists through its genome &nbsp;&nbsp; Le Monde.fr",
+      "body_en": "Andes hantavirus outbreak examined by scientists through its genome &nbsp;&nbsp; Le Monde.fr",
       "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zQzRIZ0RnUm1XMUJob1ZiOVBJenI4WGlfX0pLV1VIUUJSR2I3bE9oME9LREVBeE1sa1RWWW1jbFJja0pWTndPbHZHbTdMbDNTbHNkUGdWaEkyNjNUYmlfWg?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU25LTmJRblo2UjE5VFZjekRRYWZoUlNFUThqXzBERDdDZTM5S2FfN0xycWlnaDRsejQzZnI0eUxaT2NTQlBkVEtxVi1SUnpXUWhxTU9zcWQwSUtaV1N0WjRKN2JrSmZRZERwU1RrTkRiRGNxWlo2bDlsLWFSQmV5MHBQN0ExR3BkU2NUMF9IdjJCd3I5aXVpWVpUUFA5dDdrV0hBTHR6ZlhiMUllRUQxazVPenVSQkszdUQxOExHU2ZnY2lqZnlrTXVIMkVKNVJ0d2c?oc=5"
+    },
+    {
+      "id": "feed-e4b366f48d",
+      "manual": false,
+      "date": "2026-11-12T08:00:00+00:00",
+      "date_label": "12 novembre 2026",
+      "tag": "media",
+      "title": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
+      "title_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
+      "body": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia &nbsp;&nbsp; Science Media Centre España",
+      "body_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia &nbsp;&nbsp; Science Media Centre España",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFA5WWxzUUFSWTBjemkyUkVZTTQwdFphbnVzbkZmYW9OQi1ReFJHUGtKYmRBVnZDN0pUeDdsbVlJcGYxTm5PZUFWVzR1T0EtU0RFeTJTZEV3RGZySVpNX2JvUGQyempxMGZnUWJLZlVPLW9TVUlyR1FVMUZwZzVSdmtaaUtHemxZSnh4U2hlOXRSQ093UTVJanNwUDdSZ05qWEg4MTYxb181S3FHc1BNc1l3eVBkZ0hWRU5HaVlNQUZScG8?oc=5"
     },
     {
       "id": "feed-f4c0339abc",
@@ -80,6 +119,32 @@
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5"
     },
     {
+      "id": "feed-2694f868a2",
+      "manual": false,
+      "date": "2026-10-23T07:00:00+00:00",
+      "date_label": "23 octobre 2026",
+      "tag": "media",
+      "title": "Andes hantavirus has a secret pocket - C&EN",
+      "title_en": "Andes hantavirus has a secret pocket - C&EN",
+      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; C&amp;EN",
+      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; C&amp;EN",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
+    },
+    {
+      "id": "feed-d8397966ab",
+      "manual": false,
+      "date": "2026-10-23T07:00:00+00:00",
+      "date_label": "23 octobre 2026",
+      "tag": "media",
+      "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
+      "title_en": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
+      "body": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "body_en": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5"
+    },
+    {
       "id": "feed-1ae586c443",
       "manual": false,
       "date": "2026-09-24T07:00:00+00:00",
@@ -91,6 +156,32 @@
       "body_en": "Of mice and men: Examining how hantavirus leaps from rodent to human &nbsp;&nbsp; Virginia Tech News",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hVnFvUWlBSFowYVVoQjhwNm9xWXFpbFE1LWNsajZ6aHZweURiWmxyajFHYnVJbnFpOHNvd0p4dFc0czY2MXVZamZDTzdGT3BTX2ZYdWVJcFZpNW9mZkZod252cE10QTlEZDdwWmNibV8?oc=5"
+    },
+    {
+      "id": "feed-56ab46f440",
+      "manual": false,
+      "date": "2026-09-22T07:00:00+00:00",
+      "date_label": "22 septembre 2026",
+      "tag": "media",
+      "title": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "title_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "body": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "body_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFNFX2NXcXVsU3dlYURXMUFhSTRsRnlJdFBzSURiUE1kQTEwYm9SVERZa1hUMldIVS1Xamc3SzNGSWVHRUt0S2h1WHoyWl9kdWViRm9BeXRXVFBJZTZFRG5POGQzYlRVSjZkT2tiUmlLam5IdVd2WHdTa2M2UUt1WE5uWVZwQUU5Nm02RWVTNVJ1T1JpX285Y2poTThSLWxoOExmY0d1ejA2Um96ZGVkV3Q0eUFVSFhmai14SFdjLXk?oc=5"
+    },
+    {
+      "id": "feed-faa446a8b0",
+      "manual": false,
+      "date": "2026-09-14T07:00:00+00:00",
+      "date_label": "14 septembre 2026",
+      "tag": "media",
+      "title": "Hantavirus: biology, immune responses, and pathogenesis - Nature",
+      "title_en": "Hantavirus: biology, immune responses, and pathogenesis - Nature",
+      "body": "Hantavirus: biology, immune responses, and pathogenesis &nbsp;&nbsp; Nature",
+      "body_en": "Hantavirus: biology, immune responses, and pathogenesis &nbsp;&nbsp; Nature",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VV3g1TzVtQWh6bnN2TlQ3OUluczIwdnE0aWVYZkg1Mk5Pb1BjbWR0Vzk5dDBGVEhka0lwT3oyWE94VXdPMlRFRzhyWHNOcjhYQzdaU0hBZ3p5azNvS1dr?oc=5"
     },
     {
       "id": "feed-2153e537cd",
@@ -117,6 +208,19 @@
       "body_en": "Isolements tardifs, manque de suivi, omerta : la gestion calamiteuse d'un cas d'hantavirus en plein été, en France &nbsp;&nbsp; Radio France",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcVFtNkZ2bWZFZDRJQl9LTHRBdzhjQnNvdDlpZHN3YzlfUEpocjk3NHhPcWpETnFBVFJ4azF0V1J6cWhKa0kxa3ZHbjNNaC00YWVhUkJBRXVvTUVvcllJcXpmR3dXMExlaWY0STRDem55RXByNUh4Vm5WTHlsLWpJXzk2M2hEOE1SYTZaODdMYTlGWDdvQkhBVDJNeXRlbXdETFlNVTd3ZXBLZ3hzckZKdG96Q3pFamdOdDZfU29GVmVFOFFrVEx3M0JVcHRmdTU5U3A2Qm01cEdaMVNhd3JmaDA4d0RmekFldWxHT2dRTEdFX3FiWmNKaGhVZXpRdXNDV2Fvbno0ZXNoLXpzX2xhTGQ2VWZFVE0?oc=5"
+    },
+    {
+      "id": "feed-f522ee8a8b",
+      "manual": false,
+      "date": "2026-08-24T07:00:00+00:00",
+      "date_label": "24 août 2026",
+      "tag": "media",
+      "title": "National Quarantine Unit (NQU) & Hantavirus Response - National Emerging Special Pathogens Training & Education Center",
+      "title_en": "National Quarantine Unit (NQU) & Hantavirus Response - National Emerging Special Pathogens Training & Education Center",
+      "body": "National Quarantine Unit (NQU) & Hantavirus Response &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "body_en": "National Quarantine Unit (NQU) & Hantavirus Response &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlh5MmRkSzdSeV9BT0NFR1A5MnJkejV2cmJVeW1ySGZPNFFFc2ZBaUpJNkJ3amJMR2M4OGVaZ0ZiYjlkT2ZzTm8wZGpBLTB6SFNlaDdhQzdzQmFfaTFNa24xM2lzSjZyQnJ0QUQwYlZhOWxZRk9TRzkwT3IxQjNBUHFFSno?oc=5"
     },
     {
       "id": "feed-4bc52c78b6",
@@ -184,6 +288,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDJFN2oxWWZJbHNXdi1QaTNrX3VtSmx0T0VaSjFCQ1E4ZHFBQmVoWEJwX0s0TXJQMWtHVGRhZGJZVkZsVHhkYzk3blVnbmFrMS16dVBGVkhoWmQ1R0ZNRURNc2VicE1laG1DRlFFaklHM3BHZkppU3Fuc3VIQnFCMXVLOVk5MjE1LS1BT2NGZXJIcDRxNlFYWF93NFg4cHNqQ1pIT0xXSQ?oc=5"
     },
     {
+      "id": "feed-ac7560eb91",
+      "manual": false,
+      "date": "2026-08-01T07:00:00+00:00",
+      "date_label": "1 août 2026",
+      "tag": "media",
+      "title": "Chile declares health alert for hantavirus - Outbreak News Today",
+      "title_en": "Chile declares health alert for hantavirus - Outbreak News Today",
+      "body": "Chile declares health alert for hantavirus &nbsp;&nbsp; Outbreak News Today",
+      "body_en": "Chile declares health alert for hantavirus &nbsp;&nbsp; Outbreak News Today",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFl0WXV6UW1lelBIUHQ5ZVpseVAwUUtJX0g3cVBGSFBKTGE1S2pzYk9MTl9UbUdLbGMwczFoaDl6WVRsd1NVSkFQUE9naE5sUzd5a2FjSVYzYktiSmhQMzNCSU5yc1pYUS02WUtnb3dfSHJOa3JKTE52TkYyelQ0U05LSk5HbzFWRlg4?oc=5"
+    },
+    {
       "id": "feed-b5a245b3ca",
       "manual": false,
       "date": "2026-07-20T07:00:00+00:00",
@@ -223,6 +340,32 @@
       "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUXJaVTd0OUlXd1hjeTl6R204QkhveEczZ2lWbmR5RXZZblVvOGhRN2FITnRRc2lLU1NDbGFnazJCLW9hWnQwTXR2TGx4enRuVk1yejZyb3pTcVZEeFRrMFZGbnRweGx0V1E4eFVfZFd4Y2JiekJIMlFZdVZtSXkzR2E4QmFHdVY0UUtHYUpnV0JfNms?oc=5"
     },
     {
+      "id": "feed-325fbb587d",
+      "manual": false,
+      "date": "2026-06-24T07:00:00+00:00",
+      "date_label": "24 juin 2026",
+      "tag": "media",
+      "title": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship - CIDRAP",
+      "title_en": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship - CIDRAP",
+      "body": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship &nbsp;&nbsp; CIDRAP",
+      "body_en": "International public health response helped contain Andes hantavirus outbreak on Dutch cruise ship &nbsp;&nbsp; CIDRAP",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUnlfNUl2WnJRZ3Y3UE5CRnNoZnpfNFRDYnI3OV9fMkR0TG9kdVVPcXNQTGRYUkRvYjhRYmpMN3lNZzBYcWM2QTFZaXFfaUpvMkVaNXF0SXJUZFNjQWdvcFA4UjZiajVDR3BOSlpiZGJUOGc4MkpwS1g4bUF1X3FGYkpVZ3ByY01OZVl0YzZYMHhldS1GYkFNbWtlYjdleU5mWlFxYVpxQ3FSZXFSQUs0OHhlRU1vdkJkRzBxbzN3?oc=5"
+    },
+    {
+      "id": "feed-4c4b9769a4",
+      "manual": false,
+      "date": "2026-06-24T07:00:00+00:00",
+      "date_label": "24 juin 2026",
+      "tag": "media",
+      "title": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes - The American Journal of Managed Care",
+      "title_en": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes - The American Journal of Managed Care",
+      "body": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes &nbsp;&nbsp; The American Journal of Managed Care",
+      "body_en": "CDC Officially Ends Hantavirus Response as Outbreak Risk Recedes &nbsp;&nbsp; The American Journal of Managed Care",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY01QWXJ3RDZBaDdxM3ZncFVkdFdyWmxUeTRFeTcwWGVqeFJJS0prWldJQnFBTkI3LVFJaFdQcnJpSUpFVHhFNzhrV1h6R25OVU1NU1h4UjNobmxBXzc1Rkg1WUttRDhiakZjSWd4c1ZlNmFjblJ4bHFzWjN0MUxNUXN0NEJlaVJQWVljZTE1NnctQnpl?oc=5"
+    },
+    {
       "id": "feed-3367d8efbc",
       "manual": false,
       "date": "2026-06-21T07:00:00+00:00",
@@ -247,149 +390,6 @@
       "body_en": "La saga de l’hantavirus s’achève, mais des questions qui demeurent &nbsp;&nbsp; Le Devoir",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGs5VGxkcWtDclZraUYwZ1M5NXVMT0RvVzFnb0d0X2tVcjFGQk45M1hpNVNELXlxNFh3bzR5VHh2OVgxSVJVR2pSWGVLY2dMWmtqRmo1bk5YS1pfaEZlTE95VWFvcExNM3ZycXVJYzQ3Rm9QOVZGSTdTYTBHUzM1Tm85VmI3VEY4eHV6ekRjNGRQZVRKU0pXQzNMYmg?oc=5"
-    },
-    {
-      "id": "feed-4315b70008",
-      "manual": false,
-      "date": "2026-06-11T07:00:00+00:00",
-      "date_label": "11 juin 2026",
-      "tag": "media",
-      "title": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios - Science | AAAS",
-      "title_en": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios - Science | AAAS",
-      "body": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios &nbsp;&nbsp; Science | AAAS",
-      "body_en": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios &nbsp;&nbsp; Science | AAAS",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemJtTTFqM3JONmktSzlRV1drOVoxaG9oZG45Y1MydXdUYm1WUjdaMXQxeWZOLW9tNjlMWXRmd1ZYQ05hU1VTUzVOSXY2Y0xNV2VQSnZjTTNVNElPVkUya0ZKTWZPOE5wUVV0NGY5WDJlSGZ0Zk1KNmRxYzRkeXZ5dG11VEtoOVktdkl2Sm1LVjZiRzFrNkFodXoyMFplZEhnR0l2N2dUWXdGeVRUUlRQclhuNjdLLU81anc?oc=5"
-    },
-    {
-      "id": "feed-d3c2e01f31",
-      "manual": false,
-      "date": "2026-06-09T07:00:00+00:00",
-      "date_label": "9 juin 2026",
-      "tag": "media",
-      "title": "Hantavirus en France : quel est l'état de santé des personnes touchées ? - Touteleurope.eu",
-      "title_en": "Hantavirus en France : quel est l'état de santé des personnes touchées ? - Touteleurope.eu",
-      "body": "Hantavirus en France : quel est l'état de santé des personnes touchées ? &nbsp;&nbsp; Touteleurope.eu",
-      "body_en": "Hantavirus en France : quel est l'état de santé des personnes touchées ? &nbsp;&nbsp; Touteleurope.eu",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXNtWURLQVBGbjA0cXFoVGtVR1BzS1VHUjlWMzB1WWVla0lkRzVRZ2RFbkZNQjJ6UzBPNWVoOUhJTVQtR2s2VXpWOGtsN2dxX2VjSW5TVmFpNzhwWnBJbnU0bDZkRkxNSU1UM2lydzZqZkU3R2xzblhzMEJRaXNqdm54QzhHVUxUbUNsdVRWeS1ZTU9kMWNjZE0zR01RYWtaaWh4emJ3dk0?oc=5"
-    },
-    {
-      "id": "feed-73c53daecf",
-      "manual": false,
-      "date": "2026-05-28T07:00:00+00:00",
-      "date_label": "28 mai 2026",
-      "tag": "media",
-      "title": "What Is Hantavirus & Should I Worry About It? - Cleveland Clinic",
-      "title_en": "What Is Hantavirus & Should I Worry About It? - Cleveland Clinic",
-      "body": "What Is Hantavirus & Should I Worry About It? &nbsp;&nbsp; Cleveland Clinic",
-      "body_en": "What Is Hantavirus & Should I Worry About It? &nbsp;&nbsp; Cleveland Clinic",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZV9NdkNKNjNudzlEeTM4VlRlVEVPNk1QMzl6c1JRRnhOMTZQaWNBaFI4REpkTWRUbUQzNkt4QmV1SmhCLS03UXplV1FVd2V0XzhDUUhZTEZRNjE2SlA3S25RQ19TWWp6bjc0RlVqLU9yY1E3ajhVc1BFWllKLVpOV2c5N3FKVEllRlE?oc=5"
-    },
-    {
-      "id": "feed-4c0c2e29c2",
-      "manual": false,
-      "date": "2026-05-22T07:00:00+00:00",
-      "date_label": "22 mai 2026",
-      "tag": "media",
-      "title": "Hantavirus : ce qu'il faut savoir sur cette maladie qui touche en ce moment des Français et d'autres ressortissants européens - Touteleurope.eu",
-      "title_en": "Hantavirus : ce qu'il faut savoir sur cette maladie qui touche en ce moment des Français et d'autres ressortissants européens - Touteleurope.eu",
-      "body": "Hantavirus : ce qu'il faut savoir sur cette maladie qui touche en ce moment des Français et d'autres ressortissants européens &nbsp;&nbsp; Touteleurope.eu",
-      "body_en": "Hantavirus : ce qu'il faut savoir sur cette maladie qui touche en ce moment des Français et d'autres ressortissants européens &nbsp;&nbsp; Touteleurope.eu",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUmM0Qlg3amxRYURPQlBmRVV0UHU2UEZlalNoNnQwVUx4TlNodjNMbDhIb0doQkJ2dW5oZFVaSktrSDRhaHZDVXBDVVAyZ2Rlc0JMMnVHdU10aVZ2X0htc2RSUnk0cktFY0ZNLWZQUkQ1MW52bElkQVk1eUo4d0t0eXlNc2RUMU1zbkhQSjJlUjc0enJqZ29maFhwNTdtMko0X0dYa3dLRlRQWmFLQm83cjZqR1dMaWozbmhOUXMxN2JjMjlkcURSaEJrdGVES2R6ZTVxaWdrRHRrMkI1MGxVeVFTSkJGaHE5UjgtVXBRamdoQQ?oc=5"
-    },
-    {
-      "id": "feed-3c715dc69a",
-      "manual": false,
-      "date": "2026-05-21T07:00:00+00:00",
-      "date_label": "21 mai 2026",
-      "tag": "media",
-      "title": "Hantavirus : en Argentine, des scientifiques mènent l'enquête sur l'origine de l'épidémie - franceinfo",
-      "title_en": "Hantavirus : en Argentine, des scientifiques mènent l'enquête sur l'origine de l'épidémie - franceinfo",
-      "body": "Hantavirus : en Argentine, des scientifiques mènent l'enquête sur l'origine de l'épidémie &nbsp;&nbsp; franceinfo",
-      "body_en": "Hantavirus : en Argentine, des scientifiques mènent l'enquête sur l'origine de l'épidémie &nbsp;&nbsp; franceinfo",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbnRELVVZX0JJQ2twUnVrdExubnl1M0FnSUNvdFBhRzVkRG5ZWmUxSmliTXRiMHlYcG9ZUy1uLV9RZmFxRmY0WnlrWXJINE5kSU0xZHdpSDlKV1ZVQjd6MEFROENxS3NXUG5KN2czX3ZHcV91OFRRV3NtWF9GOFNEeUxPRU9JM0lOZDk0Q2FQX0lmUUxpNVZRcnNPb3ZZU2VpRGlYWF9weG5lNjU1bVAzMXBGc3Eta05yakhkMTY4bjctM1BGMjNzWVYtWTBEbEdZZUY3eGhZWkViNFRtTWFhR0tMWk8?oc=5"
-    },
-    {
-      "id": "feed-6e1a4e43ee",
-      "manual": false,
-      "date": "2026-05-20T07:00:00+00:00",
-      "date_label": "20 mai 2026",
-      "tag": "media",
-      "title": "Hantavirus : point de situation et mesures mises en œuvre - Les services de l'État dans le Nord",
-      "title_en": "Hantavirus : point de situation et mesures mises en œuvre - Les services de l'État dans le Nord",
-      "body": "Hantavirus : point de situation et mesures mises en œuvre &nbsp;&nbsp; Les services de l'État dans le Nord",
-      "body_en": "Hantavirus : point de situation et mesures mises en œuvre &nbsp;&nbsp; Les services de l'État dans le Nord",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDhWaUpMLWVpWVFuVWRhdWI4WVdFMmZvc1ZVU2RQNWtadlgxVjh6aUZuOWhoeFZLS2R2cS0tbVBPN3F2OHpEWGVEMFAtQWYxMlF3NExpTElzVFNjMTdZdEFWVUtKMjFhcTBIejQzQkpRdnFGV3Iyd24zZG5fcTZMYWZlRS04a2hzdFl0ZXpzbDlNVXQ4aHZaMTJ6d1VnNDllUXF6V3VR?oc=5"
-    },
-    {
-      "id": "feed-875e3c26c1",
-      "manual": false,
-      "date": "2026-05-20T07:00:00+00:00",
-      "date_label": "20 mai 2026",
-      "tag": "media",
-      "title": "WHO Health Emergencies EPI-WIN webinar: Hantavirus in Focus I: what we know and what it means - World Health Organization (WHO)",
-      "title_en": "WHO Health Emergencies EPI-WIN webinar: Hantavirus in Focus I: what we know and what it means - World Health Organization (WHO)",
-      "body": "WHO Health Emergencies EPI-WIN webinar: Hantavirus in Focus I: what we know and what it means &nbsp;&nbsp; World Health Organization (WHO)",
-      "body_en": "WHO Health Emergencies EPI-WIN webinar: Hantavirus in Focus I: what we know and what it means &nbsp;&nbsp; World Health Organization (WHO)",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYlFKTmFYZ01HWlZ0bjNERmFrcG5mMU1oclNSQnk2SU1aM2xlTkY5NDVmcmh4WWpTWTUyVHltSFJGa1gtMUctSjYtY3NqcUYxcEZBcDhZWkRBemYxSHhFcVRjNm9uZEV6eEFnMUdDZHdWTEY1MlhpWGVpRHI5WDlRQTJKTmM3aE91S0lYR1ZQQlU3T0ZMSWRxZ3JTSGU4Yk5ITFY2ZDlPdVoyd3NtVUlLY2Vab2VQbVVQNklMcjd4Q21RZw?oc=5"
-    },
-    {
-      "id": "feed-c62c161cc4",
-      "manual": false,
-      "date": "2026-05-20T07:00:00+00:00",
-      "date_label": "20 mai 2026",
-      "tag": "media",
-      "title": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
-      "title_en": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 - NEJM",
-      "body": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
-      "body_en": "Andes Hantavirus Outbreak on a Cruise Ship, 2026 &nbsp;&nbsp; NEJM",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xSzJQdm1QOTNvVXFfckdGcGNwU1p1cmFHb1FQR0RzSVFpRVFjTVo5ckI3UkxVWktmTHJTRmEzQVZISV9wa0o5c3ZNMW01MlJPSmVsTHRTUVd0VkRIUU04?oc=5"
-    },
-    {
-      "id": "feed-3b2abc18e3",
-      "manual": false,
-      "date": "2026-05-19T07:00:00+00:00",
-      "date_label": "19 mai 2026",
-      "tag": "media",
-      "title": "Andes Virus Outbreak on a Cruise Ship: Current Situation | Hantavirus - Centers for Disease Control and Prevention | CDC (.gov)",
-      "title_en": "Andes Virus Outbreak on a Cruise Ship: Current Situation | Hantavirus - Centers for Disease Control and Prevention | CDC (.gov)",
-      "body": "Andes Virus Outbreak on a Cruise Ship: Current Situation | Hantavirus &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
-      "body_en": "Andes Virus Outbreak on a Cruise Ship: Current Situation | Hantavirus &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RUThMc0pIYUVmdmh0VDhLd1J6Njk3T0Mzenppak14OWE4eWhrYjA5MEZGdDN6dnN3UzQ3aFVlNWNyeTJmQ18wU05XN2tQZjlQT09wdFRZc3VDTG4xamx2YWgyODVQaWVTUmw4?oc=5"
-    },
-    {
-      "id": "feed-05b29feb0f",
-      "manual": false,
-      "date": "2026-05-18T07:00:00+00:00",
-      "date_label": "18 mai 2026",
-      "tag": "media",
-      "title": "2026 Hantavirus Outbreak: Testing for Potential Infection - Centers for Disease Control and Prevention | CDC (.gov)",
-      "title_en": "2026 Hantavirus Outbreak: Testing for Potential Infection - Centers for Disease Control and Prevention | CDC (.gov)",
-      "body": "2026 Hantavirus Outbreak: Testing for Potential Infection &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
-      "body_en": "2026 Hantavirus Outbreak: Testing for Potential Infection &nbsp;&nbsp; Centers for Disease Control and Prevention | CDC (.gov)",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QSW9Ib29RUFhsNUh1c1NTXy1BNTE3aFYtM0ZDblROUk8teV96UTU1c0lZTU1vSU44b2J1dm5kZF9jTEJiNUVleVBPQllZMkVFXzA5d2ZNeGZveTkxRHc?oc=5"
-    },
-    {
-      "id": "feed-8b57d0c695",
-      "manual": false,
-      "date": "2026-05-18T07:00:00+00:00",
-      "date_label": "18 mai 2026",
-      "tag": "media",
-      "title": "Take precautions with hantavirus. Coloradans at higher risk. - UCHealth",
-      "title_en": "Take precautions with hantavirus. Coloradans at higher risk. - UCHealth",
-      "body": "Take precautions with hantavirus. Coloradans at higher risk. &nbsp;&nbsp; UCHealth",
-      "body_en": "Take precautions with hantavirus. Coloradans at higher risk. &nbsp;&nbsp; UCHealth",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xelZ5ZGdGVVYxYU8zY3hkWEpXVjd4RmtiWmtYU3lGVGRhM2NuMi11d0FuZ1hHYk9Fb2t5M0VOeTBSdEZRMnVjRi1QZW0xUHdMV2pCNlYtalZLeUk3X2FFanZ5VnVRbE5ERVJHMkJLMWZKZw?oc=5"
     }
   ]
 }

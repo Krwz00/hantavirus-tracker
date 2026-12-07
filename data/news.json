@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:53:57.088606+00:00",
+  "updated_at": "2026-12-07T01:44:44.185211+00:00",
   "items": [
     {
       "id": "feed-ae09223bed",
@@ -119,19 +119,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3Z3VS0yVVV2Unlwa0dMRGRsZURJT2p1T1VRb19OQ0lYcXhfVFhoVkgzNUY2ZUF3cTBtaWgteVFpYy1Md3NaMnpIZVV2NDZUV3NSN01DQVI0N1pvSXRQY3VWRU0wSGp3Z1dGQ2J4QkZXa3Etazh0dnhlVklyUzcyM05qVm8xLVV4R3dVSXB6UGViMG90Y1BXaVdsbmJWVUVsd3l3cXJCUHZMOGV2QmlGd0dwWGJ5WmRxRk9iYXo0SExmOS1Zc1V4X2M5VDkyQzhqd1E?oc=5"
     },
     {
-      "id": "feed-5fc311b70a",
-      "manual": false,
-      "date": "2026-11-13T08:00:00+00:00",
-      "date_label": "13 novembre 2026",
-      "tag": "media",
-      "title": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
-      "title_en": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
-      "body": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise &nbsp;&nbsp; Newswise",
-      "body_en": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise &nbsp;&nbsp; Newswise",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQdIBqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQQ?oc=5"
-    },
-    {
       "id": "feed-a7e563cfc4",
       "manual": false,
       "date": "2026-11-13T08:00:00+00:00",
@@ -143,6 +130,19 @@
       "body_en": "Human-to-human hantavirus spread confirmed on cruise ship &nbsp;&nbsp; Medical Xpress",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5"
+    },
+    {
+      "id": "feed-5fc311b70a",
+      "manual": false,
+      "date": "2026-11-13T08:00:00+00:00",
+      "date_label": "13 novembre 2026",
+      "tag": "media",
+      "title": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
+      "title_en": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
+      "body": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise &nbsp;&nbsp; Newswise",
+      "body_en": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise &nbsp;&nbsp; Newswise",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQdIBqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQQ?oc=5"
     },
     {
       "id": "feed-9db71ba541",
@@ -379,17 +379,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVkdfbVc3UFUzY3lLU1prSEF6TDJaRVNUcXJXeWI2V0lOTE1DdEVmalJrOHBOaVRSdEtkdDBpeGxIUkIwVm5kYlhhV2NUQ181dTVtUXhQa2REYzBacFR3azNkUDZzUlhRTU5uaVRsU1ZiT1M0bmYzZU9KS1I0ZFdxNGhITE80eEJZdWVkVXJMbGVqMXNZMUIyU0FEV05tbVV4cVc2dUx2anhYN3AtaDFrSWp0RGRUVTYteHZtbm5tRUE0QXBYaV9qX0d3RFg1YjBOYUNzSFgwcXRWekNud0hjSlVZOWJSSDl6c3hEWg?oc=5"
     },
     {
-      "id": "feed-846c599535",
+      "id": "feed-4bc52c78b6",
       "manual": false,
-      "date": "2026-08-11T07:00:00+00:00",
-      "date_label": "11 août 2026",
+      "date": "2026-08-07T07:00:00+00:00",
+      "date_label": "7 août 2026",
       "tag": "media",
-      "title": "INFO BFM. Hantavirus: les cas contact du touriste ayant transité en France identifiés et contactés - BFM",
-      "title_en": "INFO BFM. Hantavirus: les cas contact du touriste ayant transité en France identifiés et contactés - BFM",
-      "body": "INFO BFM. Hantavirus: les cas contact du touriste ayant transité en France identifiés et contactés &nbsp;&nbsp; BFM",
-      "body_en": "INFO BFM. Hantavirus: les cas contact du touriste ayant transité en France identifiés et contactés &nbsp;&nbsp; BFM",
+      "title": "Hantavirus Andes : mise en place des investigations épidémiologiques et du contact tracing suite à la détection d’un cas importé sur le territoire - Santé publique France",
+      "title_en": "Hantavirus Andes : mise en place des investigations épidémiologiques et du contact tracing suite à la détection d’un cas importé sur le territoire - Santé publique France",
+      "body": "Hantavirus Andes : mise en place des investigations épidémiologiques et du contact tracing suite à la détection d’un cas importé sur le territoire &nbsp;&nbsp; Santé publique France",
+      "body_en": "Hantavirus Andes : mise en place des investigations épidémiologiques et du contact tracing suite à la détection d’un cas importé sur le territoire &nbsp;&nbsp; Santé publique France",
       "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdG5PWGFKaERGb0hSTEJ5YmFabVdlWDFxNWh1UVc5b2ZBdmNTSmZXOUtLRHdDUDgwV3BPUVZjbnoyR3dUWnptRjNxOVV6SEdfaDFfbXZZZFk3VmZzYThOTktvdUh2NzVaeUVfQnloZDJlbEU1aS00bk5TcHI2MEhoaGJZRExmTmVaZ3dVNWNXTW9uWFYwYlBMRGJPMnUtZjBod3ZYUGRwMUlPMlRDUzJBY3RYcU8ybzMzc0JzNGV0WWU1Zk9OaHdRckJPdFVxTzAzUnRXTHNzaTFJTTBNTGI0eE9qQWM?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ0M1VzIzWWJQMGhCRlFoUkJlTFZXYTktbDJuMDVaTEM0ZmhYcnlKdmVONnZNQXN3dTYwTG82U3hkdFczQW14OTFYbU5IWlhFTG52WS1wVi1yemZvYlB4RjNSTVpCVDVUS2VoNmRaRGU3NXFlVHRPcWxWY1JtNTdkeWZWRHlVX3h0SzhMM1B2cUFMeVlHUE84MHhNd2NCbmdQOGtPVjRfSkFUMjZuSXdiMy1iSlIyVDh4ODVTQWFQNzhDdUVrbjJCUl9kZ0h4dG12T2ExNE0zUG9JS2E0Zm1tak92cw?oc=5"
     }
   ]
 }

@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-08T11:39:49.014656+00:00",
+  "updated_at": "2026-12-08T23:09:26.409169+00:00",
   "items": [
+    {
+      "id": "feed-e1a588095b",
+      "manual": false,
+      "date": "2026-12-08T17:34:57+00:00",
+      "date_label": "8 décembre 2026",
+      "tag": "media",
+      "title": "PJ.2.1, Nipah, Hantavirus, Measles And More: Infectious Disease Outbreaks That Kept The World On Alert In 2026 - Health and Me",
+      "title_en": "PJ.2.1, Nipah, Hantavirus, Measles And More: Infectious Disease Outbreaks That Kept The World On Alert In 2026 - Health and Me",
+      "body": "PJ.2.1, Nipah, Hantavirus, Measles And More: Infectious Disease Outbreaks That Kept The World On Alert In 2026 &nbsp;&nbsp; Health and Me",
+      "body_en": "PJ.2.1, Nipah, Hantavirus, Measles And More: Infectious Disease Outbreaks That Kept The World On Alert In 2026 &nbsp;&nbsp; Health and Me",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSDFJaGpxUS12Nmk0QzY2dnNvdVdoWS01ckdxYk5pbHVFMm12U3I5VzdzUVh5V3BKT01OOWZtUzBQdS1SU09VSWxOUUprZUliSlhhOUJSemU4TENUMzlOQ0NlRUVXUkFvVC1JblZmVEU2RG01eXFWRm82bnZTdDVMRm1KOGNCV2pmeW53SXk1LUtFNURLYjVGejBUOFZBUnBueGFxbU9vUERPd1czUGJhX1gtWG56M2lXVmdES1ZjNFNDRzIxampvYWxFRXpjQ0o5TEh6OHZkZkNHX0pLOU5MVnc2YTZWeksya290Tm52RmZhSUozZmRibWN5ZHk?oc=5"
+    },
     {
       "id": "feed-c156132744",
       "manual": false,
@@ -132,32 +145,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcS1CNGxXU1MyRnVsYzNRa3R5SkJaMGo0cFRYSF9yZ2xMVTZ2eDVvVGFJTHZPa2VvWE1CbG5jcDZtenpZNDVvbHhKUW9OUVVwRGp3SlF5Z3V2N2VwR2JOZ1NRZm9Vc0JRckdzZ25qNW1WZEVGRUwweWZiMkR4Z0pqWGhBbjlsOWx6Szc5cDRKWF9OSmUxSHhJaXQyMG1VTE5oZV9ROV9Yam1lWXlDYjFtb2Zn?oc=5"
     },
     {
-      "id": "feed-f6063959a3",
-      "manual": false,
-      "date": "2026-11-13T08:00:00+00:00",
-      "date_label": "13 novembre 2026",
-      "tag": "media",
-      "title": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril - rts.ch",
-      "title_en": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril - rts.ch",
-      "body": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril &nbsp;&nbsp; rts.ch",
-      "body_en": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril &nbsp;&nbsp; rts.ch",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOTBpTTRrMzFibmZtRV96d2ZrYklDR2pRUjgyajRHZTVROGkzeG9BN05PZ1JBNHpJc3dURUp4M05TQlhUbGx2a09QVkpDSDlldUJ3d2M2eFVpRXJ4M2labnRNVEdnRXl2V08wWWZJb0FhdjJia1BIc2wybi04QXlUdXdpRHYtbjNFck14bmx6UnNMVUNrQUV1WkwwQWhka01na0syYkN5MG5yckVaell3ME05SndxYnJjVHQ2MERVNHpURnA1aDdiczlmMmZPVHlJYnlxVWFReHV1R0E?oc=5"
-    },
-    {
-      "id": "feed-75d5c5d375",
-      "manual": false,
-      "date": "2026-11-13T08:00:00+00:00",
-      "date_label": "13 novembre 2026",
-      "tag": "media",
-      "title": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé - rts.ch",
-      "title_en": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé - rts.ch",
-      "body": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé &nbsp;&nbsp; rts.ch",
-      "body_en": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé &nbsp;&nbsp; rts.ch",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3Z3VS0yVVV2Unlwa0dMRGRsZURJT2p1T1VRb19OQ0lYcXhfVFhoVkgzNUY2ZUF3cTBtaWgteVFpYy1Md3NaMnpIZVV2NDZUV3NSN01DQVI0N1pvSXRQY3VWRU0wSGp3Z1dGQ2J4QkZXa3Etazh0dnhlVklyUzcyM05qVm8xLVV4R3dVSXB6UGViMG90Y1BXaVdsbmJWVUVsd3l3cXJCUHZMOGV2QmlGd0dwWGJ5WmRxRk9iYXo0SExmOS1Zc1V4X2M5VDkyQzhqd1E?oc=5"
-    },
-    {
       "id": "feed-a7e563cfc4",
       "manual": false,
       "date": "2026-11-13T08:00:00+00:00",
@@ -197,17 +184,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRzdyallzSkE5QzlpcENTWkNydk8xTC1tOHhTRGRhS3RfdWJUcE1XUGM4YUlxQURrU0VqTk4yd3hqcDRoMW0xX0QyQjktR09zTnpBYnRKQ1BWeWZGQ1V0eFpIRkU5bGVGdzd3R3EwTmZQaUZ4dGlLZzhBeU1mQ0lGakI2SS0yY181R1NCQWVZSEpuUFdlMkFpN08wVzF0RHpXSlRGeW5nSloycHdEOXgwajFfTzEzRFBjakRIb3BlcHZiTmRPMGVvMzdCa2tBRlRUWXlkcG5UUjJuZGdfTG91R3BsRjVoTEo4bnlaT2c3WXBQRVhQRUhlRzdJeGhYYndTVU80?oc=5"
     },
     {
-      "id": "feed-307d7c6c5b",
+      "id": "feed-f246f63711",
       "manual": false,
       "date": "2026-11-12T08:00:00+00:00",
       "date_label": "12 novembre 2026",
       "tag": "media",
-      "title": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» - 24 Heures",
-      "title_en": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» - 24 Heures",
-      "body": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» &nbsp;&nbsp; 24 Heures",
-      "body_en": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» &nbsp;&nbsp; 24 Heures",
+      "title": "Hantavirus : les enseignements d'une enquête de chercheurs internationaux - Boursorama",
+      "title_en": "Hantavirus : les enseignements d'une enquête de chercheurs internationaux - Boursorama",
+      "body": "Hantavirus : les enseignements d'une enquête de chercheurs internationaux &nbsp;&nbsp; Boursorama",
+      "body_en": "Hantavirus : les enseignements d'une enquête de chercheurs internationaux &nbsp;&nbsp; Boursorama",
       "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW1hYkZCNDJsVV9QcWZFS3ZIckdGTklUZGNTZjBXY1RKd2J3WjFDLXdBVi1YMXFZdkdhZ09LdlJqb2NHbVpCTjJFY1FlVzZ1TjBjNm5qWUgxX2tjRFF3SnZJZmNrMGRWU0dHbUlqSTJTb3ZmNkhzOWNNZjZCWXpVV0ZGSWJqeC1VVmt3NTlPbVdKWkNNY1hkRw?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGYwWnhJY2xVUnV6OE9FeEhNdUY1UHIzT096MmgyWVNGVXVfSFZvZ21ncGFEX29MS1VabUx4b2Q4SkIzMUlaWnprTkU2R3pNekNWMV9WRTZXU3c5NGxJNjRQLUZpOEF6X0Q5dXdkdzNiRnBuQm9KSm1xSlE4UHdXVHkyaUJ6eEdLV0JHb2lRY0M1SGhNRjhHOXA0c2hjYU5pM2tZSlVBOEdyVjVVLTBDS2lZVGt1NnlMektxMlB0WDdWQzJ2X3RTYzA4anhXU1ByRzFKRzJIRlhFcU44SDFPeUJGeDFvbUluQ0c5ZU1SVVhpam9FSHfSAfsBQVVfeXFMTzZhSElZZndlOHYwM3pXbjdSZUh5Qnc2VEMwSEg3Sk1aXzl3YVJ4R08wQ05aN3JUODVlUmFJbDQtVTV6eHBGZklGZFR5eWNZMXdYa3VVTkl3ZHMzcHR5LXh2dDExU3Z6a0pjYzRNSElIM2lNajMweWh4MGRqS1pzS2ltWnVkTlFoM0pfdHF3aTJuVTFJYTZqaWZtSlpzemdQV2t5cEdzUHBWRzJhcUFqMTJBdHRRdGlPM3hNN1NMZk90dWpESmV3djNkb2loTXc3T2JSZkhObTM0WV9UMmpYTFRQSWlwOTR1d0dtWDNLaUJ4Wm1KN2J6U1hXUjQ?oc=5"
     },
     {
       "id": "feed-8a12ac1f3d",
@@ -327,17 +314,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hVnFvUWlBSFowYVVoQjhwNm9xWXFpbFE1LWNsajZ6aHZweURiWmxyajFHYnVJbnFpOHNvd0p4dFc0czY2MXVZamZDTzdGT3BTX2ZYdWVJcFZpNW9mZkZod252cE10QTlEZDdwWmNibV8?oc=5"
     },
     {
-      "id": "feed-11047dc14d",
+      "id": "feed-56ab46f440",
       "manual": false,
-      "date": "2026-09-16T07:00:00+00:00",
-      "date_label": "16 septembre 2026",
+      "date": "2026-09-22T07:00:00+00:00",
+      "date_label": "22 septembre 2026",
       "tag": "media",
-      "title": "Quels enseignements tirer des récentes épidémies d'hantavirus et d'Ebola ? - Medscape",
-      "title_en": "Quels enseignements tirer des récentes épidémies d'hantavirus et d'Ebola ? - Medscape",
-      "body": "Quels enseignements tirer des récentes épidémies d'hantavirus et d'Ebola ? &nbsp;&nbsp; Medscape",
-      "body_en": "Quels enseignements tirer des récentes épidémies d'hantavirus et d'Ebola ? &nbsp;&nbsp; Medscape",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbTdhS1JxWlVIbjVqM0dOa1FzanF2eXlLdmVEcFIxTDhDNzNPQmhTVkVHdE9oU29sVE9OLVd4UjRxZXpyZ1hZSXRBMEcyZFdhNDkyWU9UejhuQTJ1Xy1uMzM3dXVoYm5lbENkMTZ1Y3lTWFFPa2oyZGtVbkcyLWtSM2xIUHFUaXBEWE5RaXlVeTVFWHQyVm1lYTJvRXMxbDg?oc=5"
+      "title": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "title_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "body": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "body_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFNFX2NXcXVsU3dlYURXMUFhSTRsRnlJdFBzSURiUE1kQTEwYm9SVERZa1hUMldIVS1Xamc3SzNGSWVHRUt0S2h1WHoyWl9kdWViRm9BeXRXVFBJZTZFRG5POGQzYlRVSjZkT2tiUmlLam5IdVd2WHdTa2M2UUt1WE5uWVZwQUU5Nm02RWVTNVJ1T1JpX285Y2poTThSLWxoOExmY0d1ejA2Um96ZGVkV3Q0eUFVSFhmai14SFdjLXk?oc=5"
     },
     {
       "id": "feed-faa446a8b0",
@@ -379,17 +366,30 @@
       "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSW9fX1ZJZjhOdllkNkVGdzBCUi0tWXkwMXdaeFlMZmJDSE1NUHFkZFB0cEUyczJfel9reEZ0bHcteWp0RFExRmtVYmpaQ0dsUmtqTzRBZDBkTDRKUEhVQ1BndVdEVE1lbl9oYlFXVEZUbzNBaE4tWWFBMXNEQU9NV3RZS1J4aGhnQVZHdFBnQ2VuZHhYcDVJU2RnVjhreDFLd0x6RlN0VVdsOTlha243VUdfd2JmMEk0UVRwdzRVRVRUNjVoRE5rYVJBRE94TExEWnVva0hmN0YyX09PZTRXaUdmQl9oNzU0SU1rQW5BZWNJM0U?oc=5"
     },
     {
-      "id": "feed-4be422ed22",
+      "id": "feed-a9ee5502e8",
       "manual": false,
-      "date": "2026-09-08T07:00:00+00:00",
-      "date_label": "8 septembre 2026",
+      "date": "2026-09-07T07:00:00+00:00",
+      "date_label": "7 septembre 2026",
       "tag": "media",
-      "title": "La gestion d’un cas d’Hantavirus cet été fait polémique à Limoges - 20 Minutes",
-      "title_en": "La gestion d’un cas d’Hantavirus cet été fait polémique à Limoges - 20 Minutes",
-      "body": "La gestion d’un cas d’Hantavirus cet été fait polémique à Limoges &nbsp;&nbsp; 20 Minutes",
-      "body_en": "La gestion d’un cas d’Hantavirus cet été fait polémique à Limoges &nbsp;&nbsp; 20 Minutes",
+      "title": "Un vaccin contre l’hantavirus bientôt disponible ? - Gavi, the Vaccine Alliance",
+      "title_en": "Un vaccin contre l’hantavirus bientôt disponible ? - Gavi, the Vaccine Alliance",
+      "body": "Un vaccin contre l’hantavirus bientôt disponible ? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
+      "body_en": "Un vaccin contre l’hantavirus bientôt disponible ? &nbsp;&nbsp; Gavi, the Vaccine Alliance",
       "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOclplRUllcW5NMHVOUHBXU3lVRUY1c195N1V0ellrUWlmZnpDTUFnOXhaeHFNZVFKN0hNRVVNSUtlRDk2WHZPa0dCWkY4bk1MVjk4Vmw5NkJXMlhKS2ZESmlsUFVhaVpRNC1IdDFaZVRWNlRKX2VFMnpWbGFWdGJ6UzBFekpaNC1qV0QzSDhmb01iX3U0bGN1Rkh1RXFGeW84UFB1MnRlNEpwd1Y3eGFDRE5UQjRIT3I0dHM0YkE4OEpfamhvbVE?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2xNZFVMU0pwT09welVfb0NvTUpFVTl3eW9mXzZFM1VQZWJpSFh3T2ttXzRCTWcwMHJWTmFzcUxfS0ZuZGw5UHJ2bjFRYXBLVEh3R2JwSVFXNG82RlpBVTE3TTF1SU9BNDg0dmMwbVY1Z05icDZxdWtfdkpDUkNhM0ItelpZVWM?oc=5"
+    },
+    {
+      "id": "feed-43cf739a7f",
+      "manual": false,
+      "date": "2026-09-07T07:00:00+00:00",
+      "date_label": "7 septembre 2026",
+      "tag": "media",
+      "title": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - Franceinfo",
+      "title_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - Franceinfo",
+      "body": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; Franceinfo",
+      "body_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; Franceinfo",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaHhFa0pUOE4xT2VDd0l3WDNiN2NwU3lOVDZmNVBGX2tBcVMwQ2NBcnVDMkxjV21wbEVfRzA3TXpiMFI2cmVlbDFXcXozWmxBZVpDNzFOWkw4cldvSUQweTA4MkpzTENQd1lzdk5Md2VoUlRoZHBIR01icGZ5TUt2SGNRcFNhU1A1TS1iNzc3cmhDU0FpUUZTV2laN19oRWZXR1pJbkd1ZUtFRGFhN2ZvcTBmQnRYVmdnVUdqU3FUS0lmVUFwUGF6ZjVWd1g1a291ZmVRaGg1WWlVaGt0a25qWEEtcV9ndkRRYXlxUnMyWUQybFpkLVNQZmZhR09BOUh1c2lsaw?oc=5"
     }
   ]
 }

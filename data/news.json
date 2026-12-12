@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:55:44.042388+00:00",
+  "updated_at": "2026-12-12T01:12:30.922716+00:00",
   "items": [
     {
       "id": "feed-38b8fa7d6c",
@@ -106,19 +106,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5"
     },
     {
-      "id": "feed-5d416e1869",
-      "manual": false,
-      "date": "2026-11-26T05:00:00+00:00",
-      "date_label": "26 novembre 2026",
-      "tag": "media",
-      "title": "🦠 Hantavirus : comment le virus s'est-il propagé pendant la croisière ? - Techno-Science",
-      "title_en": "🦠 Hantavirus : comment le virus s'est-il propagé pendant la croisière ? - Techno-Science",
-      "body": "🦠 Hantavirus : comment le virus s'est-il propagé pendant la croisière ? &nbsp;&nbsp; Techno-Science",
-      "body_en": "🦠 Hantavirus : comment le virus s'est-il propagé pendant la croisière ? &nbsp;&nbsp; Techno-Science",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFkxRkhYSTB6YU00aU9hYXNUNEpCSVpGSTlOMjl2TDE1ZEIwaE80c0dXOS1kQ3A0cGZZbDkzQkFsdS1ySUM2V05KbVVvQkVpSVhXSzJOb0xWclpNTU5EeGpRcEoyVDVrZzc4SXhPOTRwbTIzSWg2N28wS0VaZl9ObnVEVVhaOEliRTNNQmhaS0JFZGtyQjdWUzJFZEVSdw?oc=5"
-    },
-    {
       "id": "feed-10b69b7ed4",
       "manual": false,
       "date": "2026-11-20T08:00:00+00:00",
@@ -184,6 +171,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcS1CNGxXU1MyRnVsYzNRa3R5SkJaMGo0cFRYSF9yZ2xMVTZ2eDVvVGFJTHZPa2VvWE1CbG5jcDZtenpZNDVvbHhKUW9OUVVwRGp3SlF5Z3V2N2VwR2JOZ1NRZm9Vc0JRckdzZ25qNW1WZEVGRUwweWZiMkR4Z0pqWGhBbjlsOWx6Szc5cDRKWF9OSmUxSHhJaXQyMG1VTE5oZV9ROV9Yam1lWXlDYjFtb2Zn?oc=5"
     },
     {
+      "id": "feed-f6063959a3",
+      "manual": false,
+      "date": "2026-11-13T08:00:00+00:00",
+      "date_label": "13 novembre 2026",
+      "tag": "media",
+      "title": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril - rts.ch",
+      "title_en": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril - rts.ch",
+      "body": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril &nbsp;&nbsp; rts.ch",
+      "body_en": "Des scientifiques remontent le fil de l'épidémie d'hantavirus sur un paquebot en avril &nbsp;&nbsp; rts.ch",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOTBpTTRrMzFibmZtRV96d2ZrYklDR2pRUjgyajRHZTVROGkzeG9BN05PZ1JBNHpJc3dURUp4M05TQlhUbGx2a09QVkpDSDlldUJ3d2M2eFVpRXJ4M2labnRNVEdnRXl2V08wWWZJb0FhdjJia1BIc2wybi04QXlUdXdpRHYtbjNFck14bmx6UnNMVUNrQUV1WkwwQWhka01na0syYkN5MG5yckVaell3ME05SndxYnJjVHQ2MERVNHpURnA1aDdiczlmMmZPVHlJYnlxVWFReHV1R0E?oc=5"
+    },
+    {
       "id": "feed-a7e563cfc4",
       "manual": false,
       "date": "2026-11-13T08:00:00+00:00",
@@ -234,19 +234,6 @@
       "body_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 &nbsp;&nbsp; Science | AAAS",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5"
-    },
-    {
-      "id": "feed-e4b366f48d",
-      "manual": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "date_label": "12 novembre 2026",
-      "tag": "media",
-      "title": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
-      "title_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
-      "body": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia &nbsp;&nbsp; Science Media Centre España",
-      "body_en": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia &nbsp;&nbsp; Science Media Centre España",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFA5WWxzUUFSWTBjemkyUkVZTTQwdFphbnVzbkZmYW9OQi1ReFJHUGtKYmRBVnZDN0pUeDdsbVlJcGYxTm5PZUFWVzR1T0EtU0RFeTJTZEV3RGZySVpNX2JvUGQyempxMGZnUWJLZlVPLW9TVUlyR1FVMUZwZzVSdmtaaUtHemxZSnh4U2hlOXRSQ093UTVJanNwUDdSZ05qWEg4MTYxb181S3FHc1BNc1l3eVBkZ0hWRU5HaVlNQUZScG8?oc=5"
     },
     {
       "id": "feed-f4c0339abc",
@@ -327,6 +314,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hVnFvUWlBSFowYVVoQjhwNm9xWXFpbFE1LWNsajZ6aHZweURiWmxyajFHYnVJbnFpOHNvd0p4dFc0czY2MXVZamZDTzdGT3BTX2ZYdWVJcFZpNW9mZkZod252cE10QTlEZDdwWmNibV8?oc=5"
     },
     {
+      "id": "feed-56ab46f440",
+      "manual": false,
+      "date": "2026-09-22T07:00:00+00:00",
+      "date_label": "22 septembre 2026",
+      "tag": "media",
+      "title": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "title_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections - CIDRAP",
+      "body": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "body_en": "Study shows high need for respiratory support in patients with severe Andes hantavirus infections &nbsp;&nbsp; CIDRAP",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMFNFX2NXcXVsU3dlYURXMUFhSTRsRnlJdFBzSURiUE1kQTEwYm9SVERZa1hUMldIVS1Xamc3SzNGSWVHRUt0S2h1WHoyWl9kdWViRm9BeXRXVFBJZTZFRG5POGQzYlRVSjZkT2tiUmlLam5IdVd2WHdTa2M2UUt1WE5uWVZwQUU5Nm02RWVTNVJ1T1JpX285Y2poTThSLWxoOExmY0d1ejA2Um96ZGVkV3Q0eUFVSFhmai14SFdjLXk?oc=5"
+    },
+    {
       "id": "feed-faa446a8b0",
       "manual": false,
       "date": "2026-09-14T07:00:00+00:00",
@@ -384,10 +384,10 @@
       "date": "2026-09-07T07:00:00+00:00",
       "date_label": "7 septembre 2026",
       "tag": "media",
-      "title": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - Franceinfo",
-      "title_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - Franceinfo",
-      "body": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; Franceinfo",
-      "body_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; Franceinfo",
+      "title": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - franceinfo",
+      "title_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été - franceinfo",
+      "body": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; franceinfo",
+      "body_en": "INFO RADIOFRANCE. Hantavirus : 45 personnes ont dû être placées en quarantaine après la détection d'un cas isolé en France cet été &nbsp;&nbsp; franceinfo",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQaHhFa0pUOE4xT2VDd0l3WDNiN2NwU3lOVDZmNVBGX2tBcVMwQ2NBcnVDMkxjV21wbEVfRzA3TXpiMFI2cmVlbDFXcXozWmxBZVpDNzFOWkw4cldvSUQweTA4MkpzTENQd1lzdk5Md2VoUlRoZHBIR01icGZ5TUt2SGNRcFNhU1A1TS1iNzc3cmhDU0FpUUZTV2laN19oRWZXR1pJbkd1ZUtFRGFhN2ZvcTBmQnRYVmdnVUdqU3FUS0lmVUFwUGF6ZjVWd1g1a291ZmVRaGg1WWlVaGt0a25qWEEtcV9ndkRRYXlxUnMyWUQybFpkLVNQZmZhR09BOUh1c2lsaw?oc=5"
     }

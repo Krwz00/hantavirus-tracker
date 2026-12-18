@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:13:41.110708+00:00",
+  "updated_at": "2026-12-18T07:46:35.937689+00:00",
   "items": [
     {
       "id": "feed-56b25e23e6",
@@ -353,19 +353,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzFYalZ0UFNVSTVYVWp3Z3h1VWszQTdSVkdOTTJDam0wWnZ2NEdRX09VS1V3VTQ5bUc5eUg1ck5FczItNjNyal9LZklxTENabEdiaVBvazFmNnlBNzhoMG9HRWNoYlZHcTB0WTRHRU5xcURPMmhrWlM3Nnd0SGt6dFg1TXl4QmtiYzZ1YU1NQmYzUVBON3BteUpLSlVfdnZjVm5WQk5LbzBTUHRRUzhPRlJYeDVyMUk?oc=5"
     },
     {
-      "id": "feed-8a12ac1f3d",
-      "manual": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "date_label": "12 novembre 2026",
-      "tag": "media",
-      "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
-      "title_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
-      "body": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 &nbsp;&nbsp; Science | AAAS",
-      "body_en": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 &nbsp;&nbsp; Science | AAAS",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5"
-    },
-    {
       "id": "feed-f4c0339abc",
       "manual": false,
       "date": "2026-11-09T08:00:00+00:00",
@@ -390,6 +377,19 @@
       "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr &nbsp;&nbsp; Institut Pasteur",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeTlaQUNUOFBySS1PcU9LSUU0NEtZcHFJUlhQdGVhejFwWmVCN0tzUUlRZkQ1ZGVMREMzRF9QOTdYWHRhWHFrUDRTN2J2dTg1UTZla2hKUjY3MG9FalhVQjdVN1BIUTN4VnNNaFVuaExyd3ZreHowMWFrT1liWWhTbmJmVnlxTUQxejExTEdoMEZxZndpNEJvYTB5S2dLcGxhVVE4LUl3TDREMnAxWTc0aUd0OHRUSmRMbmpJRnpLa3F2V3FrN2FaUEFTWjY2bDlDRHFDczRISHQxaUNHTUw1Rk5oNU5HQkYwSW5XN1Y4R3I?oc=5"
+    },
+    {
+      "id": "feed-2694f868a2",
+      "manual": false,
+      "date": "2026-10-23T07:00:00+00:00",
+      "date_label": "23 octobre 2026",
+      "tag": "media",
+      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "title_en": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:41:53.490033+00:00",
+  "updated_at": "2026-12-18T19:30:13.301949+00:00",
   "items": [
     {
       "id": "feed-56b25e23e6",
@@ -28,6 +28,58 @@
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5"
     },
     {
+      "id": "feed-6ad740050e",
+      "manual": false,
+      "date": "2026-12-15T13:03:17+00:00",
+      "date_label": "15 décembre 2026",
+      "tag": "media",
+      "title": "“Aura”, “Hantavirus”, “Racisé”... Voici les 10 mots les plus consultés du Petit Robert en 2026 - Le Dauphiné Libéré",
+      "title_en": "“Aura”, “Hantavirus”, “Racisé”... Voici les 10 mots les plus consultés du Petit Robert en 2026 - Le Dauphiné Libéré",
+      "body": "“Aura”, “Hantavirus”, “Racisé”... Voici les 10 mots les plus consultés du Petit Robert en 2026 &nbsp;&nbsp; Le Dauphiné Libéré",
+      "body_en": "“Aura”, “Hantavirus”, “Racisé”... Voici les 10 mots les plus consultés du Petit Robert en 2026 &nbsp;&nbsp; Le Dauphiné Libéré",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSkl4TFZMeTJqZmdmX3dyRnVWV2plUlZjVVYxRWFTaTdVUWVDQmt5T09Ob0d6d2JmazFlUkcyNVFOYlNuUlVfUXYzWk1JSXJDWUlkZ243MWtCTzhKNGJNb2N1Z1g2cE9hVFo3YUVDd1N6c2g3VmFCQmxVTmVrZjRYMzNfNm9JTi1sc3JYUVlfcTNzSVN6Yk1veEtlZnluZ0VKQ0FpbHlwNTB3MUgzTDZ3Ry1DQ0ZETXZPcXk0cmV1eXQ5aGpNY19hdUJBZURmSG80UDdMdjRybi0?oc=5"
+    },
+    {
+      "id": "feed-cad85fd9f1",
+      "manual": false,
+      "date": "2026-12-15T10:40:17+00:00",
+      "date_label": "15 décembre 2026",
+      "tag": "media",
+      "title": "Cagnard, aura, hantavirus... le dictionnaire \"Le Robert\" dévoile les dix mots qui ont marqué l'année 2026 - TF1 Info",
+      "title_en": "Cagnard, aura, hantavirus... le dictionnaire \"Le Robert\" dévoile les dix mots qui ont marqué l'année 2026 - TF1 Info",
+      "body": "Cagnard, aura, hantavirus... le dictionnaire \"Le Robert\" dévoile les dix mots qui ont marqué l'année 2026 &nbsp;&nbsp; TF1 Info",
+      "body_en": "Cagnard, aura, hantavirus... le dictionnaire \"Le Robert\" dévoile les dix mots qui ont marqué l'année 2026 &nbsp;&nbsp; TF1 Info",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWRjZTRnSUJJMGl4NmdnRUFQSXNrenJJZGxhWVgyUjZVRGppdTh3eGtZWGlqang5Q0lTbFVEeTU4eU9oR25mVmhmYlBCOEo3OGZVcUZkZzZHTjhJYlpYYzRrZGRWRXQ0OHRoaGxCek5mQm5jUVFRcmdyRHpHc0h6SlZKVmZrOVVfazNscEhDbE1iNVRjRUJ1b2VERFZHeW1zMkJlNDVFVUZ1VHN1OVk3WFdBeFpTQWZTYUhnQXktMlV3ZFF3TzE5Wl9HaTV1enFBMklDb21iOXpnZw?oc=5"
+    },
+    {
+      "id": "feed-0639e42a22",
+      "manual": false,
+      "date": "2026-12-15T08:34:33+00:00",
+      "date_label": "15 décembre 2026",
+      "tag": "media",
+      "title": "« Aura », « prompter », « hantavirus »… Quels sont les 10 mots les plus recherchés en 2026, selon Le Robert - Le Télégramme",
+      "title_en": "« Aura », « prompter », « hantavirus »… Quels sont les 10 mots les plus recherchés en 2026, selon Le Robert - Le Télégramme",
+      "body": "« Aura », « prompter », « hantavirus »… Quels sont les 10 mots les plus recherchés en 2026, selon Le Robert &nbsp;&nbsp; Le Télégramme",
+      "body_en": "« Aura », « prompter », « hantavirus »… Quels sont les 10 mots les plus recherchés en 2026, selon Le Robert &nbsp;&nbsp; Le Télégramme",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSVM5QjZRczh6OUlZTVVWbGFnb1I1VjZJN3lKaVdlUWhfOWhId0JVOVVpMkdfOGV2RnZmeTEtd011ajdsVVhYTXhiWjVaMEhCT1ZVN0xvOGFiNUhUeGN3MWRTU0VVeVRzdGF4bE9aMlVnX05DX3EtbWQ3YVZ0Y0tENjVBaldzQ254QlVqWEtfbUFnRE5sT1ZHYy1ZajNEbGFnQTFZT0EtSDl4Yk9qNlZ2bldrV0Vlc3gzUHRLb0owNkgxLWJsTGJBTGVsUk5rdy04VFJsMA?oc=5"
+    },
+    {
+      "id": "feed-140c2819c3",
+      "manual": false,
+      "date": "2026-12-15T07:49:52+00:00",
+      "date_label": "15 décembre 2026",
+      "tag": "media",
+      "title": "Aura, prompter, hantavirus : Le Petit Robert dévoile les dix mots les plus recherchés de l'année 2026 - ici.fr",
+      "title_en": "Aura, prompter, hantavirus : Le Petit Robert dévoile les dix mots les plus recherchés de l'année 2026 - ici.fr",
+      "body": "Aura, prompter, hantavirus : Le Petit Robert dévoile les dix mots les plus recherchés de l'année 2026 &nbsp;&nbsp; ici.fr",
+      "body_en": "Aura, prompter, hantavirus : Le Petit Robert dévoile les dix mots les plus recherchés de l'année 2026 &nbsp;&nbsp; ici.fr",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUGUycGJ2OVFTMzRMdUZoWWI0YXlHa0dTdkllUDlyazhROXFBVjhUbEVrZU1ERy0yeXFaZFNSZ3FDbUxyMW5MNVpxUV9ScS1DdnVNazBpVjBSTW1RcVFUMnk0aE54WUVfa1Y0d3FZbk42aHRHbTBSdV9rQWFzOHdRakZMOG81VnkyWWl0UTJZZDZLdFBOMlVHTVRpLXFERzdlY2NDWXNyT3lXSGx2dUp1U29lMGlBaG5kUlRZNWhKbDkwRnYtbjU5OXh3NmQ4ZEJfbHFjZEJmSTBCbFQ1aUVJ?oc=5"
+    },
+    {
       "id": "feed-c948fdcabc",
       "manual": false,
       "date": "2026-12-15T05:55:02+00:00",
@@ -39,19 +91,6 @@
       "body_en": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne &nbsp;&nbsp; franceinfo",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYkRHeEQ2SXJvSy10eUY4VnBTTy1lZWtDbXRUZV9ueE5JSnBIYVZTLUFtVGg4bmprcjc3Y2k5S0ZTeVMwSl9nSk0wRWpfRk1HaWxSSmJGOE03WGlsbFE0SzlheVVUQ04wM25XeVNkbUZIMnp4M0M4U2VQUHFRbXYzZ2Z6VlltOUFoZEozMW5nZjg0cjNHMmhvZXBwWC1qUmRXRm4yU0gtVWkwZ3NfYllDTEpzUmQ3THBxUkFyLVh5d3UyLWU0R2JhRkVCWHVnUkpHd2ZKN180SkhzVEktTC1ER0JHRlA1S3ZWSUdtTmFrTFBNYURlODJZRWptcHpqTE5CMjUyR29zcm96SXhaekhJOTBUTnoyUQ?oc=5"
-    },
-    {
-      "id": "feed-38b8fa7d6c",
-      "manual": false,
-      "date": "2026-12-10T10:58:10+00:00",
-      "date_label": "10 décembre 2026",
-      "tag": "media",
-      "title": "« Pourquoi Thomas Sotto quitte RTL ? », « Hantavirus, c’est quoi ? » : les recherches populaires de Google en 2026 - Paris Match",
-      "title_en": "« Pourquoi Thomas Sotto quitte RTL ? », « Hantavirus, c’est quoi ? » : les recherches populaires de Google en 2026 - Paris Match",
-      "body": "« Pourquoi Thomas Sotto quitte RTL ? », « Hantavirus, c’est quoi ? » : les recherches populaires de Google en 2026 &nbsp;&nbsp; Paris Match",
-      "body_en": "« Pourquoi Thomas Sotto quitte RTL ? », « Hantavirus, c’est quoi ? » : les recherches populaires de Google en 2026 &nbsp;&nbsp; Paris Match",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVVdhQWpvV1lYcG5BbWdUR1dnNmw5aU5lZHh4SWc2WmtIOWZ5NldzNTY4LWYwcVlxNmEwZVppSjRuckJzODczNWxxenAtcGpDMXFVYTZqa085R2hQV0tzUmlEZVExVXEwMXJtRGFBeUVYRTliTk02dG1PRFBDbDJDUDM4VUxBYmd4UmExeXJHemxEWFp1N0lnM3NPWWFwTU5ETUFmcmtGaXZENmVUeWhkRndmdmRSWmxpTVBwbi16OE5zYS13bEV0U0RTR3E5VlNIRVVjRDBMRQ?oc=5"
     },
     {
       "id": "feed-c156132744",
@@ -80,17 +119,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5"
     },
     {
-      "id": "feed-fc2023fd6a",
+      "id": "feed-286566039c",
       "manual": false,
-      "date": "2026-11-29T09:34:19+00:00",
-      "date_label": "29 novembre 2026",
+      "date": "2026-12-03T11:34:07+00:00",
+      "date_label": "3 décembre 2026",
       "tag": "media",
-      "title": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UDG)",
-      "title_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UDG)",
-      "body": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UDG)",
-      "body_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UDG)",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWpieUlhZGJzMWpMS3FpUlFIUFh5aE9ueTVPek03SmM1SV9hRm1JT0J3dldnQTB1OUFycWJwYk9GSE5wYWF1TERmRVBVY2hrdHEzMF9IdUljbnFwZnVxRkJrXy1INUo4S2hjR0k1d1RaNkZvR1NQdllzUERlOGZzanl0dV81ZE1pcEtyMk1iemRQTHNMSzRKWU9MQk50WXlCOXJmV0ZrVkxnX3M?oc=5"
+      "title": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
+      "title_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
+      "body": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention &nbsp;&nbsp; the-innovation.org",
+      "body_en": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention &nbsp;&nbsp; the-innovation.org",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94eXN2UXNaTmhqTlZJbzVfaTR5b1dQVUtSM1hMQXRtVjJaclgteEtGWjFIR25tMmdCa3hZbEdRNDFSNmJfZGhLTkh2S2JjWEl3UWdmczN4aks2Sm5zZmpjU2JHNXVPd0pMTENTOXc5bTU2N2pJbnh1aA?oc=5"
     },
     {
       "id": "feed-5d416e1869",
@@ -197,19 +236,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcS1CNGxXU1MyRnVsYzNRa3R5SkJaMGo0cFRYSF9yZ2xMVTZ2eDVvVGFJTHZPa2VvWE1CbG5jcDZtenpZNDVvbHhKUW9OUVVwRGp3SlF5Z3V2N2VwR2JOZ1NRZm9Vc0JRckdzZ25qNW1WZEVGRUwweWZiMkR4Z0pqWGhBbjlsOWx6Szc5cDRKWF9OSmUxSHhJaXQyMG1VTE5oZV9ROV9Yam1lWXlDYjFtb2Zn?oc=5"
     },
     {
-      "id": "feed-75d5c5d375",
-      "manual": false,
-      "date": "2026-11-13T08:00:00+00:00",
-      "date_label": "13 novembre 2026",
-      "tag": "media",
-      "title": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé - rts.ch",
-      "title_en": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé - rts.ch",
-      "body": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé &nbsp;&nbsp; rts.ch",
-      "body_en": "Hantavirus à bord du Hondius: une enquête révèle comment le virus s'est propagé &nbsp;&nbsp; rts.ch",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd3Z3VS0yVVV2Unlwa0dMRGRsZURJT2p1T1VRb19OQ0lYcXhfVFhoVkgzNUY2ZUF3cTBtaWgteVFpYy1Md3NaMnpIZVV2NDZUV3NSN01DQVI0N1pvSXRQY3VWRU0wSGp3Z1dGQ2J4QkZXa3Etazh0dnhlVklyUzcyM05qVm8xLVV4R3dVSXB6UGViMG90Y1BXaVdsbmJWVUVsd3l3cXJCUHZMOGV2QmlGd0dwWGJ5WmRxRk9iYXo0SExmOS1Zc1V4X2M5VDkyQzhqd1E?oc=5"
-    },
-    {
       "id": "feed-a7e563cfc4",
       "manual": false,
       "date": "2026-11-13T08:00:00+00:00",
@@ -234,32 +260,6 @@
       "body_en": "Hantavirus : décrypter la souche Andes, une étape essentielle pour retracer le parcours de l’épidémie &nbsp;&nbsp; Le Monde.fr",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRzdyallzSkE5QzlpcENTWkNydk8xTC1tOHhTRGRhS3RfdWJUcE1XUGM4YUlxQURrU0VqTk4yd3hqcDRoMW0xX0QyQjktR09zTnpBYnRKQ1BWeWZGQ1V0eFpIRkU5bGVGdzd3R3EwTmZQaUZ4dGlLZzhBeU1mQ0lGakI2SS0yY181R1NCQWVZSEpuUFdlMkFpN08wVzF0RHpXSlRGeW5nSloycHdEOXgwajFfTzEzRFBjakRIb3BlcHZiTmRPMGVvMzdCa2tBRlRUWXlkcG5UUjJuZGdfTG91R3BsRjVoTEo4bnlaT2c3WXBQRVhQRUhlRzdJeGhYYndTVU80?oc=5"
-    },
-    {
-      "id": "feed-307d7c6c5b",
-      "manual": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "date_label": "12 novembre 2026",
-      "tag": "media",
-      "title": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» - 24 Heures",
-      "title_en": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» - 24 Heures",
-      "body": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» &nbsp;&nbsp; 24 Heures",
-      "body_en": "Des scientifiques confirment la manière dont le hantavirus s'est propagé à bord du «Hondius» &nbsp;&nbsp; 24 Heures",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW1hYkZCNDJsVV9QcWZFS3ZIckdGTklUZGNTZjBXY1RKd2J3WjFDLXdBVi1YMXFZdkdhZ09LdlJqb2NHbVpCTjJFY1FlVzZ1TjBjNm5qWUgxX2tjRFF3SnZJZmNrMGRWU0dHbUlqSTJTb3ZmNkhzOWNNZjZCWXpVV0ZGSWJqeC1VVmt3NTlPbVdKWkNNY1hkRw?oc=5"
-    },
-    {
-      "id": "feed-ab4a88489e",
-      "manual": false,
-      "date": "2026-11-12T08:00:00+00:00",
-      "date_label": "12 novembre 2026",
-      "tag": "media",
-      "title": "Hantavirus: une étude confirme la transmission humaine à bord du navire MV Hondius - 20 Minuten",
-      "title_en": "Hantavirus: une étude confirme la transmission humaine à bord du navire MV Hondius - 20 Minuten",
-      "body": "Hantavirus: une étude confirme la transmission humaine à bord du navire MV Hondius &nbsp;&nbsp; 20 Minuten",
-      "body_en": "Hantavirus: une étude confirme la transmission humaine à bord du navire MV Hondius &nbsp;&nbsp; 20 Minuten",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzFYalZ0UFNVSTVYVWp3Z3h1VWszQTdSVkdOTTJDam0wWnZ2NEdRX09VS1V3VTQ5bUc5eUg1ck5FczItNjNyal9LZklxTENabEdiaVBvazFmNnlBNzhoMG9HRWNoYlZHcTB0WTRHRU5xcURPMmhrWlM3Nnd0SGt6dFg1TXl4QmtiYzZ1YU1NQmYzUVBON3BteUpLSlVfdnZjVm5WQk5LbzBTUHRRUzhPRlJYeDVyMUk?oc=5"
     },
     {
       "id": "feed-8a12ac1f3d",
@@ -293,25 +293,12 @@
       "date": "2026-10-26T07:00:00+00:00",
       "date_label": "26 octobre 2026",
       "tag": "media",
-      "title": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr - Institut Pasteur",
-      "title_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr - Institut Pasteur",
-      "body": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr &nbsp;&nbsp; Institut Pasteur",
-      "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr &nbsp;&nbsp; Institut Pasteur",
+      "title": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
+      "title_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
+      "body": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
+      "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeTlaQUNUOFBySS1PcU9LSUU0NEtZcHFJUlhQdGVhejFwWmVCN0tzUUlRZkQ1ZGVMREMzRF9QOTdYWHRhWHFrUDRTN2J2dTg1UTZla2hKUjY3MG9FalhVQjdVN1BIUTN4VnNNaFVuaExyd3ZreHowMWFrT1liWWhTbmJmVnlxTUQxejExTEdoMEZxZndpNEJvYTB5S2dLcGxhVVE4LUl3TDREMnAxWTc0aUd0OHRUSmRMbmpJRnpLa3F2V3FrN2FaUEFTWjY2bDlDRHFDczRISHQxaUNHTUw1Rk5oNU5HQkYwSW5XN1Y4R3I?oc=5"
-    },
-    {
-      "id": "feed-2694f868a2",
-      "manual": false,
-      "date": "2026-10-23T07:00:00+00:00",
-      "date_label": "23 octobre 2026",
-      "tag": "media",
-      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "title_en": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
     },
     {
       "id": "feed-d8397966ab",
@@ -325,6 +312,19 @@
       "body_en": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5"
+    },
+    {
+      "id": "feed-2694f868a2",
+      "manual": false,
+      "date": "2026-10-23T07:00:00+00:00",
+      "date_label": "23 octobre 2026",
+      "tag": "media",
+      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "title_en": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
+      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
     },
     {
       "id": "feed-0922cfc30d",

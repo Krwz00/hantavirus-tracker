@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:01:06.967225+00:00",
+  "updated_at": "2026-12-22T11:00:21.504093+00:00",
   "items": [
     {
       "id": "feed-24e1601f39",
@@ -132,6 +132,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5"
     },
     {
+      "id": "feed-96b7322d73",
+      "manual": false,
+      "date": "2026-12-07T08:00:00+00:00",
+      "date_label": "7 décembre 2026",
+      "tag": "media",
+      "title": "Hantavirus - Algoma Public Health",
+      "title_en": "Hantavirus - Algoma Public Health",
+      "body": "Hantavirus &nbsp;&nbsp; Algoma Public Health",
+      "body_en": "Hantavirus &nbsp;&nbsp; Algoma Public Health",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlb3A3Q0xsbWhEanJLNEdFbzI3Mk9zMmtwQ0xxSy01X3d2cHFfZ2l2akpVLWZFNEYwSlVJWWNER1Y1RXNCMW1NNWw2UzhIQWRUQmRlSjEyMmlmWjdmUE8zSzh6Q2xUVlVJaGc?oc=5"
+    },
+    {
       "id": "feed-286566039c",
       "manual": false,
       "date": "2026-12-03T11:34:07+00:00",
@@ -150,10 +163,10 @@
       "date": "2026-11-29T09:34:19+00:00",
       "date_label": "29 novembre 2026",
       "tag": "media",
-      "title": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UdG)",
-      "title_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UdG)",
-      "body": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UdG)",
-      "body_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UdG)",
+      "title": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UDG)",
+      "title_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. - Universidad de Guadalajara (UDG)",
+      "body": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UDG)",
+      "body_en": "Le risque de propagation massive du hantavirus est faible, selon les spécialistes du HCG. &nbsp;&nbsp; Universidad de Guadalajara (UDG)",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeWpieUlhZGJzMWpMS3FpUlFIUFh5aE9ueTVPek03SmM1SV9hRm1JT0J3dldnQTB1OUFycWJwYk9GSE5wYWF1TERmRVBVY2hrdHEzMF9IdUljbnFwZnVxRkJrXy1INUo4S2hjR0k1d1RaNkZvR1NQdllzUERlOGZzanl0dV81ZE1pcEtyMk1iemRQTHNMSzRKWU9MQk50WXlCOXJmV0ZrVkxnX3M?oc=5"
     },
@@ -366,30 +379,17 @@
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5"
     },
     {
-      "id": "feed-43f220f2a9",
+      "id": "feed-4fcac2c0e9",
       "manual": false,
-      "date": "2026-10-27T07:00:00+00:00",
-      "date_label": "27 octobre 2026",
+      "date": "2026-11-03T08:00:00+00:00",
+      "date_label": "3 novembre 2026",
       "tag": "media",
-      "title": "Hantavirus : une alerte sanitaire passée au filtre post-Covid - Ifop Group",
-      "title_en": "Hantavirus : une alerte sanitaire passée au filtre post-Covid - Ifop Group",
-      "body": "Hantavirus : une alerte sanitaire passée au filtre post-Covid &nbsp;&nbsp; Ifop Group",
-      "body_en": "Hantavirus : une alerte sanitaire passée au filtre post-Covid &nbsp;&nbsp; Ifop Group",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS01rMFIzUTRvTnQ3d2I1dk9zNnhRUmk0MjRBRm1XYjU0YlZIaEdTdXlxbEM5bEZxUjFiUmtHZUhpbS1sdWZzd3hwWlhOTTFuai1YUEloZHlYSTIyOW13b1FPdGhPZzFNZ2xzWjVRdUdJU3ZPYkRSWVdsM3FaSWg3YThkN2otUjRPQ2ZCSmQwVU5JQWw4LXlzUg?oc=5"
-    },
-    {
-      "id": "feed-bf98c0e815",
-      "manual": false,
-      "date": "2026-10-26T07:00:00+00:00",
-      "date_label": "26 octobre 2026",
-      "tag": "media",
-      "title": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
-      "title_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
-      "body": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
-      "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeTlaQUNUOFBySS1PcU9LSUU0NEtZcHFJUlhQdGVhejFwWmVCN0tzUUlRZkQ1ZGVMREMzRF9QOTdYWHRhWHFrUDRTN2J2dTg1UTZla2hKUjY3MG9FalhVQjdVN1BIUTN4VnNNaFVuaExyd3ZreHowMWFrT1liWWhTbmJmVnlxTUQxejExTEdoMEZxZndpNEJvYTB5S2dLcGxhVVE4LUl3TDREMnAxWTc0aUd0OHRUSmRMbmpJRnpLa3F2V3FrN2FaUEFTWjY2bDlDRHFDczRISHQxaUNHTUw1Rk5oNU5HQkYwSW5XN1Y4R3I?oc=5"
+      "title": "Russia records hantavirus outbreak: Local media - Outbreak News Today",
+      "title_en": "Russia records hantavirus outbreak: Local media - Outbreak News Today",
+      "body": "Russia records hantavirus outbreak: Local media &nbsp;&nbsp; Outbreak News Today",
+      "body_en": "Russia records hantavirus outbreak: Local media &nbsp;&nbsp; Outbreak News Today",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTR3a0Q1c2ZsQlBZNXhGYy13YlJtVkU5WVJwZWlDX29YLVVfLUNCd2hfT2V5RDNORTBOdEpXNFlUX2Zsa09aNktNTzNJenk3Mi1YUWIzSUN0TlYzZG5LQUkyRnB6WGRjVXhCdlNwWmJCamhHaUg3WkU0TDVwR2M5dQ?oc=5"
     }
   ]
 }

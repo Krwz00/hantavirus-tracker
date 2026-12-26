@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T04:43:56.975030+00:00",
+  "updated_at": "2026-12-26T11:27:16.055267+00:00",
   "items": [
     {
       "id": "feed-ac4ed1fc85",
@@ -52,19 +52,6 @@
       "body_en": "Hantavirus - timeline &nbsp;&nbsp; European Centre for Disease Prevention and Control (ECDC)",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5"
-    },
-    {
-      "id": "feed-96b7322d73",
-      "manual": false,
-      "date": "2026-12-07T08:00:00+00:00",
-      "date_label": "7 décembre 2026",
-      "tag": "media",
-      "title": "Hantavirus - Algoma Public Health",
-      "title_en": "Hantavirus - Algoma Public Health",
-      "body": "Hantavirus &nbsp;&nbsp; Algoma Public Health",
-      "body_en": "Hantavirus &nbsp;&nbsp; Algoma Public Health",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlb3A3Q0xsbWhEanJLNEdFbzI3Mk9zMmtwQ0xxSy01X3d2cHFfZ2l2akpVLWZFNEYwSlVJWWNER1Y1RXNCMW1NNWw2UzhIQWRUQmRlSjEyMmlmWjdmUE8zSzh6Q2xUVlVJaGc?oc=5"
     },
     {
       "id": "feed-286566039c",
@@ -390,6 +377,19 @@
       "body_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDMySzVaRnFDZHBrUGZGNWUtaV94SjA4aGRUeEtiNno3REwtckpVSVR4cmo2anBmRTJGcmdSOXR0WjRVNmVHQW1Ccm9TUlplWjNFN19WWUZKQlR4LW1mMmM1dDRWWTJnWG5JOTFlZGdnU2IwUmM0TDFVeHpVTnpHOW1HY0RDWUhHSC1sQ3dTZTNza25fcnZPMHFSbk9tZDRRRjFXc1BOR0xCWlBMQXVEM2RPU3VPd215RzljTzBlR3ZZWmVXSnZKa2F1aE9GUFlrUHBj?oc=5"
+    },
+    {
+      "id": "feed-99d314bebe",
+      "manual": false,
+      "date": "2026-10-07T07:00:00+00:00",
+      "date_label": "7 octobre 2026",
+      "tag": "media",
+      "title": "Hantavirus: le réchauffement climatique suspecté d’avoir contribué à la récente hausse des cas en Argentine - Le Temps",
+      "title_en": "Hantavirus: le réchauffement climatique suspecté d’avoir contribué à la récente hausse des cas en Argentine - Le Temps",
+      "body": "Hantavirus: le réchauffement climatique suspecté d’avoir contribué à la récente hausse des cas en Argentine &nbsp;&nbsp; Le Temps",
+      "body_en": "Hantavirus: le réchauffement climatique suspecté d’avoir contribué à la récente hausse des cas en Argentine &nbsp;&nbsp; Le Temps",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnl5UEcxa2FhS3ZKRTJteUNZWE1fOGtpR0k3M0VLcjZhWHVvWVpmTXJrR1dRS1Q4UXdrZlNlaFlxQXNXUU5CVGhzTzBWclllZXpRbnNmVjBPMi1hb1dVSjFRNkNCQ1BaOVluMldmN3pNT2htbTgtUlBURC1ydkY1OHdHQXotU3lRaGdwaTA0MnU1SnNkVGpZNExIZEVSZzJ2UWNsUXlJQk1nM3UwRW5qQXNSY3dxNkRQYlZudXBrclZmR2ZUVWRoemdWNmk5WGY1NWNFNw?oc=5"
     }
   ]
 }

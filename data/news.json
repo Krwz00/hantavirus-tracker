@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T07:44:44.648048+00:00",
+  "updated_at": "2026-12-28T18:35:31.674583+00:00",
   "items": [
     {
       "id": "feed-6899ebfae1",
       "manual": false,
-      "date": "2026-12-28T05:17:00+00:00",
+      "date": "2026-12-28T05:16:00+00:00",
       "date_label": "28 décembre 2026",
       "tag": "media",
       "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026 - Libération",
@@ -28,6 +28,19 @@
       "source_url": "https://www.liberation.fr/plus/numeros-speciaux/hantavirus-cafards-master-poulet-aura-les-mots-de-lannee-2026-20261228_K4GIVM452NAL7NUYGFFFOCVAUU/"
     },
     {
+      "id": "feed-81600f625f",
+      "manual": false,
+      "date": "2026-12-23T15:23:00+00:00",
+      "date_label": "23 décembre 2026",
+      "tag": "media",
+      "title": "Yearender 2026: Gold, Iran, Hantavirus among world’s 10 most searched news topics | Full list - WION",
+      "title_en": "Yearender 2026: Gold, Iran, Hantavirus among world’s 10 most searched news topics | Full list - WION",
+      "body": "Yearender 2026: Gold, Iran, Hantavirus among world’s 10 most searched news topics | Full list &nbsp;&nbsp; WION",
+      "body_en": "Yearender 2026: Gold, Iran, Hantavirus among world’s 10 most searched news topics | Full list &nbsp;&nbsp; WION",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRUVpem0xdjVpdjAxUE9qdjc5aWpYVDdMQmNHdjhyYmxqdGxXQ0NwQjVaZzVfQ2ljbFdfSVBPTllsOGRwNkdDQlBldVVJWXRDZ3NRajdkTUUxbDQ1VFZVY2ZPX25LRHU5bTFoQTN0b1NINUxqay1OM0pvbDhQbTZJbkRTNDhacXEyTDhValdTdjRaV1ZyZHpnZjRoTlV2a1ZwaVpBZVlTWndaaFVPMTBFQlBWdFdVMmgwUk94M3FlYlZrZ0h3OUJCYlQ0SFTSAdIBQVVfeXFMTVBXbzdhVkJEUEdqdXU5NHJTbXFha1hYMm9xZkVNMGhVeGFOaHJwazRUUHpUQTRRR0dJOEtzbFhZZVdnVWJab04yMFp1aE9BTDJNYU9CTTJtLUpGN01Jd2lhNW00MmhSRHdfRE5pQnhYSUxnYVc3SF9DMWJXUDBuMjIwYXRlcXQ1YTFyb1RhU1NyaXprV3BfOTMyRDJsUGtjSVQ1VUNud2RfTlNCX3NQT0JMVFp6SlR6ZEEweVR3Z2JyQkVoalVpVTNnUEs4VUdjX013?oc=5"
+    },
+    {
       "id": "feed-ac4ed1fc85",
       "manual": false,
       "date": "2026-12-16T08:00:00+00:00",
@@ -39,19 +52,6 @@
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years &nbsp;&nbsp; CIDRAP",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5"
-    },
-    {
-      "id": "feed-c948fdcabc",
-      "manual": false,
-      "date": "2026-12-15T08:00:00+00:00",
-      "date_label": "15 décembre 2026",
-      "tag": "media",
-      "title": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne - franceinfo",
-      "title_en": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne - franceinfo",
-      "body": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne &nbsp;&nbsp; franceinfo",
-      "body_en": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne &nbsp;&nbsp; franceinfo",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYkRHeEQ2SXJvSy10eUY4VnBTTy1lZWtDbXRUZV9ueE5JSnBIYVZTLUFtVGg4bmprcjc3Y2k5S0ZTeVMwSl9nSk0wRWpfRk1HaWxSSmJGOE03WGlsbFE0SzlheVVUQ04wM25XeVNkbUZIMnp4M0M4U2VQUHFRbXYzZ2Z6VlltOUFoZEozMW5nZjg0cjNHMmhvZXBwWC1qUmRXRm4yU0gtVWkwZ3NfYllDTEpzUmQ3THBxUkFyLVh5d3UyLWU0R2JhRkVCWHVnUkpHd2ZKN180SkhzVEktTC1ER0JHRlA1S3ZWSUdtTmFrTFBNYURlODJZRWptcHpqTE5CMjUyR29zcm96SXhaekhJOTBUTnoyUQ?oc=5"
     },
     {
       "id": "feed-7cba598ce5",
@@ -340,6 +340,19 @@
       "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNTR3a0Q1c2ZsQlBZNXhGYy13YlJtVkU5WVJwZWlDX29YLVVfLUNCd2hfT2V5RDNORTBOdEpXNFlUX2Zsa09aNktNTzNJenk3Mi1YUWIzSUN0TlYzZG5LQUkyRnB6WGRjVXhCdlNwWmJCamhHaUg3WkU0TDVwR2M5dQ?oc=5"
     },
     {
+      "id": "feed-f92f624a52",
+      "manual": false,
+      "date": "2026-11-02T08:00:00+00:00",
+      "date_label": "2 novembre 2026",
+      "tag": "media",
+      "title": "Brazil: São Paulo reports four cases of hantavirus infection so far this year - Outbreak News Today",
+      "title_en": "Brazil: São Paulo reports four cases of hantavirus infection so far this year - Outbreak News Today",
+      "body": "Brazil: São Paulo reports four cases of hantavirus infection so far this year &nbsp;&nbsp; Outbreak News Today",
+      "body_en": "Brazil: São Paulo reports four cases of hantavirus infection so far this year &nbsp;&nbsp; Outbreak News Today",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSEtVSVpkSlk0UHZYVU43VHpvSl9COEdXR3dXYlJSVVM3YXFFS3lBQ3pmZ1EtS1F0U3paM29TNU5uczNoSldRN0hDdXk3OUxnWV9lek0tTjlYVG11TFFKV1I1Ri1SMDZMSUt4V19FTzJwV1hKaGRmcUQ4Ui1jNXVTeml3?oc=5"
+    },
+    {
       "id": "feed-43f220f2a9",
       "manual": false,
       "date": "2026-10-27T07:00:00+00:00",
@@ -377,19 +390,6 @@
       "body_en": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5"
-    },
-    {
-      "id": "feed-2694f868a2",
-      "manual": false,
-      "date": "2026-10-23T07:00:00+00:00",
-      "date_label": "23 octobre 2026",
-      "tag": "media",
-      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "title_en": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
     }
   ]
 }

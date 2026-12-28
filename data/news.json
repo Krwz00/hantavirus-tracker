@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-28T00:37:12.699699+00:00",
+  "updated_at": "2026-12-28T07:44:44.648048+00:00",
   "items": [
+    {
+      "id": "feed-6899ebfae1",
+      "manual": false,
+      "date": "2026-12-28T05:17:00+00:00",
+      "date_label": "28 décembre 2026",
+      "tag": "media",
+      "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026 - Libération",
+      "title_en": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026 - Libération",
+      "body": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026 &nbsp;&nbsp; Libération",
+      "body_en": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026 &nbsp;&nbsp; Libération",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2NibWN6VU9EQVVXSk5mS0lSZU50aWQ1YUtLTWJORkdLOUkxYmw5SzFvMUo2R1BoYm1HMngzYjhpUlVxb0dzQWxEN1QyQ2RzdFI3cHRVQXBKaXl0V2t0LWpxSzBKdlV1SFBnOUtJMUk0R2RxRXQ1ZmY3WkxtMnZiWXZSUXdMR2VPWjdfODlld0FtVXlSa3BUVmZIRk5WR3Q4dHhrblRTYTZJb0x3SE53T1BmTDZ3aDB6Vi1rTWFxdDB5MXUtQjVjeVJIU3U3M2V0aTlTdUx5M2stTGlVM2xF?oc=5"
+    },
+    {
+      "id": "feed-ea9228e745",
+      "manual": false,
+      "date": "2026-12-28T05:16:00+00:00",
+      "date_label": "28 décembre 2026",
+      "tag": "media",
+      "title": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026",
+      "title_en": "Hantavirus, cafards, Master poulet, aura… Les mots de l’année 2026",
+      "body": "Quel lien entre «slopaganda», «cadmium» et «for sure» ? Ce sont des mots qui ont marqué l’actualité de l’année écoulée. Tour d’horizon.",
+      "body_en": "Quel lien entre «slopaganda», «cadmium» et «for sure» ? Ce sont des mots qui ont marqué l’actualité de l’année écoulée. Tour d’horizon.",
+      "source": "Libération",
+      "source_url": "https://www.liberation.fr/plus/numeros-speciaux/hantavirus-cafards-master-poulet-aura-les-mots-de-lannee-2026-20261228_K4GIVM452NAL7NUYGFFFOCVAUU/"
+    },
     {
       "id": "feed-ac4ed1fc85",
       "manual": false,
@@ -364,32 +390,6 @@
       "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
-    },
-    {
-      "id": "feed-0922cfc30d",
-      "manual": false,
-      "date": "2026-10-13T07:00:00+00:00",
-      "date_label": "13 octobre 2026",
-      "tag": "media",
-      "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
-      "title_en": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
-      "body": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
-      "body_en": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5"
-    },
-    {
-      "id": "feed-6d8957f376",
-      "manual": false,
-      "date": "2026-10-07T07:00:00+00:00",
-      "date_label": "7 octobre 2026",
-      "tag": "media",
-      "title": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
-      "title_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
-      "body": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
-      "body_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDMySzVaRnFDZHBrUGZGNWUtaV94SjA4aGRUeEtiNno3REwtckpVSVR4cmo2anBmRTJGcmdSOXR0WjRVNmVHQW1Ccm9TUlplWjNFN19WWUZKQlR4LW1mMmM1dDRWWTJnWG5JOTFlZGdnU2IwUmM0TDFVeHpVTnpHOW1HY0RDWUhHSC1sQ3dTZTNza25fcnZPMHFSbk9tZDRRRjFXc1BOR0xCWlBMQXVEM2RPU3VPd215RzljTzBlR3ZZWmVXSnZKa2F1aE9GUFlrUHBj?oc=5"
     }
   ]
 }

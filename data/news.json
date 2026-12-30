@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29T18:31:04.915456+00:00",
+  "updated_at": "2026-12-30T00:07:00.042959+00:00",
   "items": [
     {
       "id": "feed-801316ee6f",
       "manual": false,
-      "date": "2026-12-29T15:28:17+00:00",
+      "date": "2026-12-29T13:00:00+00:00",
       "date_label": "29 décembre 2026",
       "tag": "media",
       "title": "Hantavirus a textbook case, but DRC conflict thwarts Ebola response - BioWorld News",
@@ -39,19 +39,6 @@
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years &nbsp;&nbsp; CIDRAP",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5"
-    },
-    {
-      "id": "feed-7cba598ce5",
-      "manual": false,
-      "date": "2026-12-09T08:00:00+00:00",
-      "date_label": "9 décembre 2026",
-      "tag": "media",
-      "title": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 - lanouvellerepublique.fr",
-      "title_en": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 - lanouvellerepublique.fr",
-      "body": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 &nbsp;&nbsp; lanouvellerepublique.fr",
-      "body_en": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 &nbsp;&nbsp; lanouvellerepublique.fr",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPb0VxVElVWF9ydHA0VXd3dzlaTzZIRzZUd1JkZTZZMGs5Qm42andvWFU4SlNTNDAyZjhHX1R1eEZrSlh3ZzZPRmpWdjRwNEJfUF81d1V3aE0wZ3Q3SjE0TXdMZG1heUxVdG5SNjdSSVlaazBKOWxiZ25JdUJMUFpsWmp2aVVtdFVUYl9FWDJXRUNnV1hRTlhsQ191REhFQnA3bTlobVdlOTJ5ZmVQOVhKRnlfN1hvaUFhOHY5TkRZazFCdEpRZ04zbEZScnhuWGNOckVfU1I0WlB6NWIzSHVOTUh3QV9IYkszMkVyYw?oc=5"
     },
     {
       "id": "feed-15ca767ada",
@@ -390,6 +377,19 @@
       "body_en": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5"
+    },
+    {
+      "id": "feed-6d8957f376",
+      "manual": false,
+      "date": "2026-10-07T07:00:00+00:00",
+      "date_label": "7 octobre 2026",
+      "tag": "media",
+      "title": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
+      "title_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
+      "body": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
+      "body_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDMySzVaRnFDZHBrUGZGNWUtaV94SjA4aGRUeEtiNno3REwtckpVSVR4cmo2anBmRTJGcmdSOXR0WjRVNmVHQW1Ccm9TUlplWjNFN19WWUZKQlR4LW1mMmM1dDRWWTJnWG5JOTFlZGdnU2IwUmM0TDFVeHpVTnpHOW1HY0RDWUhHSC1sQ3dTZTNza25fcnZPMHFSbk9tZDRRRjFXc1BOR0xCWlBMQXVEM2RPU3VPd215RzljTzBlR3ZZWmVXSnZKa2F1aE9GUFlrUHBj?oc=5"
     }
   ]
 }

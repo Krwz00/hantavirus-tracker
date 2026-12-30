@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T00:07:00.042959+00:00",
+  "updated_at": "2026-12-30T07:38:18.259234+00:00",
   "items": [
+    {
+      "id": "feed-3bcb5cd94c",
+      "manual": false,
+      "date": "2026-12-30T02:18:36+00:00",
+      "date_label": "30 décembre 2026",
+      "tag": "media",
+      "title": "Argentina reports 3 recent cases of Andes hantavirus - Outbreak News Today",
+      "title_en": "Argentina reports 3 recent cases of Andes hantavirus - Outbreak News Today",
+      "body": "Argentina reports 3 recent cases of Andes hantavirus &nbsp;&nbsp; Outbreak News Today",
+      "body_en": "Argentina reports 3 recent cases of Andes hantavirus &nbsp;&nbsp; Outbreak News Today",
+      "source": "Google News (EN)",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16eWRTbjNfV1Jfel91ckpXMWs4YndxQ09jMUU0OFd0VGp4SFFxRUpRc1p5MGdDRXlpT1pGNW1xMUpGZmxtQmN3RURwREVLRTVjRU1CSXVqcW1ROENJWUI3QlZ2cllVMEdUdll4YjNzejhqSHVnWkRSb1RJYmY2QQ?oc=5"
+    },
     {
       "id": "feed-801316ee6f",
       "manual": false,
@@ -39,6 +52,32 @@
       "body_en": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years &nbsp;&nbsp; CIDRAP",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5"
+    },
+    {
+      "id": "feed-c948fdcabc",
+      "manual": false,
+      "date": "2026-12-15T08:00:00+00:00",
+      "date_label": "15 décembre 2026",
+      "tag": "media",
+      "title": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne - Franceinfo",
+      "title_en": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne - Franceinfo",
+      "body": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne &nbsp;&nbsp; Franceinfo",
+      "body_en": "Aura, hantavirus, racisé... Le Petit Robert dévoile les dix mots qui ont marqué l'année 2026 sur son dictionnaire en ligne &nbsp;&nbsp; Franceinfo",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYkRHeEQ2SXJvSy10eUY4VnBTTy1lZWtDbXRUZV9ueE5JSnBIYVZTLUFtVGg4bmprcjc3Y2k5S0ZTeVMwSl9nSk0wRWpfRk1HaWxSSmJGOE03WGlsbFE0SzlheVVUQ04wM25XeVNkbUZIMnp4M0M4U2VQUHFRbXYzZ2Z6VlltOUFoZEozMW5nZjg0cjNHMmhvZXBwWC1qUmRXRm4yU0gtVWkwZ3NfYllDTEpzUmQ3THBxUkFyLVh5d3UyLWU0R2JhRkVCWHVnUkpHd2ZKN180SkhzVEktTC1ER0JHRlA1S3ZWSUdtTmFrTFBNYURlODJZRWptcHpqTE5CMjUyR29zcm96SXhaekhJOTBUTnoyUQ?oc=5"
+    },
+    {
+      "id": "feed-7cba598ce5",
+      "manual": false,
+      "date": "2026-12-09T08:00:00+00:00",
+      "date_label": "9 décembre 2026",
+      "tag": "media",
+      "title": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 - lanouvellerepublique.fr",
+      "title_en": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 - lanouvellerepublique.fr",
+      "body": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 &nbsp;&nbsp; lanouvellerepublique.fr",
+      "body_en": "\"Six-seven\", \"hantavirus\", Iran et Patrick Bruel : Google dévoile les recherches les plus populaires en 2026 &nbsp;&nbsp; lanouvellerepublique.fr",
+      "source": "Google Actualités (FR)",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPb0VxVElVWF9ydHA0VXd3dzlaTzZIRzZUd1JkZTZZMGs5Qm42andvWFU4SlNTNDAyZjhHX1R1eEZrSlh3ZzZPRmpWdjRwNEJfUF81d1V3aE0wZ3Q3SjE0TXdMZG1heUxVdG5SNjdSSVlaazBKOWxiZ25JdUJMUFpsWmp2aVVtdFVUYl9FWDJXRUNnV1hRTlhsQ191REhFQnA3bTlobVdlOTJ5ZmVQOVhKRnlfN1hvaUFhOHY5TkRZazFCdEpRZ04zbEZScnhuWGNOckVfU1I0WlB6NWIzSHVOTUh3QV9IYkszMkVyYw?oc=5"
     },
     {
       "id": "feed-15ca767ada",
@@ -332,10 +371,10 @@
       "date": "2026-10-26T07:00:00+00:00",
       "date_label": "26 octobre 2026",
       "tag": "media",
-      "title": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
-      "title_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux - Institut Pasteur",
-      "body": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
-      "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux &nbsp;&nbsp; Institut Pasteur",
+      "title": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr - Institut Pasteur",
+      "title_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr - Institut Pasteur",
+      "body": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr &nbsp;&nbsp; Institut Pasteur",
+      "body_en": "Des scientifiques révèlent comment le hantavirus mortel Andes se fixe aux cellules humaines, une piste pour de futurs antiviraux | Pasteur.fr &nbsp;&nbsp; Institut Pasteur",
       "source": "Google Actualités (FR)",
       "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeTlaQUNUOFBySS1PcU9LSUU0NEtZcHFJUlhQdGVhejFwWmVCN0tzUUlRZkQ1ZGVMREMzRF9QOTdYWHRhWHFrUDRTN2J2dTg1UTZla2hKUjY3MG9FalhVQjdVN1BIUTN4VnNNaFVuaExyd3ZreHowMWFrT1liWWhTbmJmVnlxTUQxejExTEdoMEZxZndpNEJvYTB5S2dLcGxhVVE4LUl3TDREMnAxWTc0aUd0OHRUSmRMbmpJRnpLa3F2V3FrN2FaUEFTWjY2bDlDRHFDczRISHQxaUNHTUw1Rk5oNU5HQkYwSW5XN1Y4R3I?oc=5"
     },
@@ -351,45 +390,6 @@
       "body_en": "Andes Hantavirus: What New Research Means for Clinical Preparedness &nbsp;&nbsp; National Emerging Special Pathogens Training & Education Center",
       "source": "Google News (EN)",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5"
-    },
-    {
-      "id": "feed-2694f868a2",
-      "manual": false,
-      "date": "2026-10-23T07:00:00+00:00",
-      "date_label": "23 octobre 2026",
-      "tag": "media",
-      "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "title_en": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-      "body": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "body_en": "Andes hantavirus has a secret pocket &nbsp;&nbsp; Chemical & Engineering News",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5"
-    },
-    {
-      "id": "feed-0922cfc30d",
-      "manual": false,
-      "date": "2026-10-13T07:00:00+00:00",
-      "date_label": "13 octobre 2026",
-      "tag": "media",
-      "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
-      "title_en": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
-      "body": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
-      "body_en": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques &nbsp;&nbsp; Nature",
-      "source": "Google News (EN)",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5"
-    },
-    {
-      "id": "feed-6d8957f376",
-      "manual": false,
-      "date": "2026-10-07T07:00:00+00:00",
-      "date_label": "7 octobre 2026",
-      "tag": "media",
-      "title": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
-      "title_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes - Le Temps",
-      "body": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
-      "body_en": "Hantavirus: tout savoir sur le rat pygmée de rizière à longue queue, réservoir principal du virus des Andes &nbsp;&nbsp; Le Temps",
-      "source": "Google Actualités (FR)",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSDMySzVaRnFDZHBrUGZGNWUtaV94SjA4aGRUeEtiNno3REwtckpVSVR4cmo2anBmRTJGcmdSOXR0WjRVNmVHQW1Ccm9TUlplWjNFN19WWUZKQlR4LW1mMmM1dDRWWTJnWG5JOTFlZGdnU2IwUmM0TDFVeHpVTnpHOW1HY0RDWUhHSC1sQ3dTZTNza25fcnZPMHFSbk9tZDRRRjFXc1BOR0xCWlBMQXVEM2RPU3VPd215RzljTzBlR3ZZWmVXSnZKa2F1aE9GUFlrUHBj?oc=5"
     }
   ]
 }
